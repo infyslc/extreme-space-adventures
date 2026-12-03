@@ -1,0 +1,486 @@
+[
+  {
+    "id": "group-with-balloon-bw",
+    "asset": "1480095284742-K67FAMXOEY3LN1MJ45UH",
+    "alt": "Black and white photo of a small group standing around a large round balloon on open scrubland under a cloudy sky.",
+    "caption": "A launch-day group around the balloon, early in the Pegasus years.",
+    "tags": ["ground"],
+    "flight": null
+  },
+  {
+    "id": "payload-box-on-blanket",
+    "asset": "1480099275994-ERZUM4C6MRRA1C6IECER",
+    "alt": "A white foam payload box and a black tool case resting on a blanket on the ground next to a car.",
+    "caption": "The payload box and tool case laid out before launch.",
+    "tags": ["ground"],
+    "flight": "pegasus-i"
+  },
+  {
+    "id": "balloon-envelope-unrolled",
+    "asset": "1480099276004-0M85HX7SYGS1G4K2UODM",
+    "alt": "Two crew members hold up the pale balloon envelope beside an SUV while a third sits on the ground, with snowy mountains behind them.",
+    "caption": "Unrolling the balloon envelope, mountains behind.",
+    "tags": ["ground"],
+    "flight": "pegasus-i"
+  },
+  {
+    "id": "balloon-filled-group",
+    "asset": "1480099278265-WDQ1JJ7X3ATLCXRYPGBN",
+    "alt": "A large white balloon, already filled, floats above a small group of people next to an SUV, with snow-capped mountains in the distance.",
+    "caption": "Filled and ready to be let go.",
+    "tags": ["ground"],
+    "flight": "pegasus-i"
+  },
+  {
+    "id": "coloured-balloons-on-payload",
+    "asset": "1480099323084-UBAVAXN08N10O11Z045D",
+    "alt": "Several small coloured balloons tied above a bag-style payload container resting on a blanket.",
+    "caption": "Small coloured balloons tied above a payload container.",
+    "tags": ["ground"],
+    "flight": "pegasus-i"
+  },
+  {
+    "id": "two-crew-hold-balloon",
+    "asset": "1480099282992-WEOCH87K2NPYCDYEIM4L",
+    "alt": "Two crew members hold a large white balloon upright next to an SUV on open ground under a blue sky.",
+    "caption": "Two of the crew steady the balloon before release.",
+    "tags": ["ground", "crew"],
+    "flight": "pegasus-i"
+  },
+  {
+    "id": "suv-mountain-overlook",
+    "asset": "1480099345047-F6NU20IQWUE8X0ZTFKOZ",
+    "alt": "A grey SUV parked on a gravel mountain road with a hazy valley and pine-covered slope behind it.",
+    "caption": "Out on a gravel mountain road.",
+    "tags": ["ground"],
+    "flight": "pegasus-i"
+  },
+  {
+    "id": "snowy-road-sign",
+    "asset": "1480099398774-EP4GXYWS8C8K167OFYI0",
+    "alt": "A brown signpost on a snowy mountain road with evergreen trees and a far horizon.",
+    "caption": "A signpost on a snowy mountain road.",
+    "tags": ["ground"],
+    "flight": "pegasus-i"
+  },
+  {
+    "id": "buckskin-ridge-map",
+    "asset": "1480099413411-CAK2Z7O3W1AQIV3DKQH2",
+    "alt": "Satellite map of a rugged ridge with a red marker showing where a payload came down near Buckskin Ridge Road.",
+    "caption": "Satellite map marking where the payload came down near Buckskin Ridge Road.",
+    "tags": ["map"],
+    "flight": "pegasus-i"
+  },
+  {
+    "id": "balloon-70-percent",
+    "asset": "1480099972003-SNRS98FLWMN52L07TAIU",
+    "alt": "A balloon about 70 percent inflated with three crew members working around it next to a vehicle in a flat field.",
+    "caption": "The balloon at about 70 percent inflated.",
+    "tags": ["ground"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "farmland-from-above",
+    "asset": "1480099975192-E8AOQ0IYOWAZNI0H828F",
+    "alt": "Rows of farmland seen from the payload camera, tilted toward a pale hazy horizon with thin clouds.",
+    "caption": "Farm rows slipping away below the climbing payload.",
+    "tags": ["altitude"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "hazy-plains",
+    "asset": "1480099976407-D03PRAD2N312V4JNCNMK",
+    "alt": "Hazy plains and fields from high above, with a pale band of sky at the horizon.",
+    "caption": "Plains fading into haze.",
+    "tags": ["altitude"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "blue-horizon-cloud-bands",
+    "asset": "1480099980303-YU41702BI3RVLASWFW4F",
+    "alt": "Thin bands of cloud and a deepening blue sky above a hazy horizon.",
+    "caption": "The sky starts to darken above the haze.",
+    "tags": ["altitude"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "mountains-and-plains",
+    "asset": "1480099983484-1MVVB2RSHTAODPGACWTG",
+    "alt": "Rugged brown mountains, plains and patches of snow far below a pale sky.",
+    "caption": "Mountains, plains and patches of snow from high up.",
+    "tags": ["altitude"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "curve-deck-of-cloud",
+    "asset": "1480099986303-S8YSRCNB3HYX3MGH9DM3",
+    "alt": "The curved edge of the Earth with a thin blue atmosphere above a wide deck of white cloud and a nearly black sky.",
+    "caption": "The curve of the Earth above a wide deck of cloud.",
+    "tags": ["altitude"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "curve-patchy-cloud",
+    "asset": "1480099989722-M94661OFB3R2D0MT3MUE",
+    "alt": "A gently curved horizon with a thin blue band of atmosphere above patchy cloud and land.",
+    "caption": "Patchy cloud, land and a thin blue line of atmosphere.",
+    "tags": ["altitude"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "curve-wispy-cirrus",
+    "asset": "1480099995485-WO9OG9NSB5B6AABZSP77",
+    "alt": "A bright blue limb of the Earth above wispy white cirrus streaks and land far below.",
+    "caption": "Wispy cirrus streaks beneath a bright blue limb.",
+    "tags": ["altitude"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "curve-bright-clouds",
+    "asset": "1480099996293-MXE38WKX3I7AFOJ01C7Y",
+    "alt": "A sharply curved horizon with bright white cloud on the right and a deep black sky above a thin blue glow.",
+    "caption": "Bright cloud and a black sky above the thin blue glow of the atmosphere.",
+    "tags": ["altitude"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "touchdown-point",
+    "asset": "1480099997398-GZ3VG8PE2N97JXUQVG6X",
+    "alt": "Two crew members crouch in tall dry grass next to the recovered payload, smiling for the camera.",
+    "caption": "Mihir and Jonathan at the touchdown point with the recovered payload.",
+    "tags": ["ground", "crew"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "black-bag-on-sheet",
+    "asset": "1480100434860-SVVJFKXX4G0HLX3DEF2I",
+    "alt": "A black camera-style bag with a coiled green cable lying on a white sheet.",
+    "caption": "Gear laid out on a white sheet.",
+    "tags": ["ground"],
+    "flight": "pegasus-iii"
+  },
+  {
+    "id": "arms-out-with-balloon",
+    "asset": "1480100434875-BWLV042FTK6JWTHM31ZU",
+    "alt": "Two crew members stand in a dry desert with arms spread beside a tall helium cylinder and a huge white balloon above them.",
+    "caption": "Arms out beside the balloon and a helium cylinder.",
+    "tags": ["ground", "crew"],
+    "flight": "pegasus-iii"
+  },
+  {
+    "id": "red-balloon-in-sky",
+    "asset": "1480100437801-B9H4VZU1JWBZGBIBN3Z6",
+    "alt": "A small red balloon in a pale blue sky above a flat desert and low mountains.",
+    "caption": "A red speck climbing over the desert.",
+    "tags": ["ground"],
+    "flight": "pegasus-iii"
+  },
+  {
+    "id": "crouching-with-payload",
+    "asset": "1480100437912-IC91ZXR6K3VK4LFGCXKF",
+    "alt": "A crew member crouches over a small payload on the ground in desert scrub, his long shadow beside him.",
+    "caption": "Checking the payload in the desert scrub.",
+    "tags": ["ground", "crew"],
+    "flight": "pegasus-iii"
+  },
+  {
+    "id": "balloon-fill-desert-wide",
+    "asset": "1480055580323-38L82U2UG2YN49U3WRII",
+    "alt": "A crew fills a large white balloon on a blue tarp in a wide, flat desert with distant mountains.",
+    "caption": "Filling the balloon on a tarp in the desert.",
+    "tags": ["ground"],
+    "flight": null
+  },
+  {
+    "id": "photog-and-crew-sunset",
+    "asset": "1482594239854-UURN37RWNIE432KKIM3W",
+    "alt": "Five people stand together in front of a vivid pink and orange sunset sky.",
+    "caption": "The Photog Adventures and ofto space crews together at sunset.",
+    "tags": ["crew"],
+    "flight": "photog-adventures-flight-uno"
+  },
+  {
+    "id": "launch-balloon-suv",
+    "asset": "1480064782155-NAIE7248N9907V1UR4B5",
+    "alt": "Three people launch a large white balloon beside an SUV in dry scrubland, with distant mountains under a blue sky.",
+    "caption": "A balloon about to go up from dry scrubland.",
+    "tags": ["ground"],
+    "flight": "pegasus-i"
+  },
+  {
+    "id": "payload-case-on-tarp",
+    "asset": "1480064810834-T8SX3QBXL6BG9VAAFGNM",
+    "alt": "A green hard case with a black bag on top, tied with orange cord, resting on a grey tarp.",
+    "caption": "The payload case, tied up and ready.",
+    "tags": ["ground"],
+    "flight": "pegasus-i"
+  },
+  {
+    "id": "plains-in-haze-wide",
+    "asset": "1480065058924-67E8VRURCH8ISQU48P65",
+    "alt": "A wide hazy plain with a faint cloud band across a pale blue sky, taken from high up.",
+    "caption": "A wide plain under a faint band of cloud.",
+    "tags": ["altitude"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "curve-rainbow-edge",
+    "asset": "1480065270066-21EPOE3CRK5CS3N3NS5G",
+    "alt": "A glowing blue edge of the atmosphere over a dark curved horizon, with bright clouds in the lower left.",
+    "caption": "A pale rainbow edge to the atmosphere over the dark horizon.",
+    "tags": ["altitude"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "curve-black-sky",
+    "asset": "1480065353269-S28XSXXDYK1LH5LL2ESZ",
+    "alt": "A thin blue line of atmosphere above white cloud with the blackness of space filling the upper half of the frame.",
+    "caption": "The upper half of the frame is already black.",
+    "tags": ["altitude"],
+    "flight": "pegasus-ii"
+  },
+  {
+    "id": "desert-valley-ridge",
+    "asset": "1480065513277-0QLUPTMSJH6XLVHT3HDW",
+    "alt": "A wide desert valley with a dark mountain ridge on the right and a hazy horizon.",
+    "caption": "A desert valley and a dark ridge.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "sun-over-desert-peaks",
+    "asset": "1480065532509-ZUFZKM1L2JIS55FX8ZQ9",
+    "alt": "The sun shining through haze above dark desert mountains.",
+    "caption": "The sun burning through haze above desert peaks.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "sun-over-cloud-layers",
+    "asset": "1480065569956-ARLGL9BKCD9WYIA1H741",
+    "alt": "The sun above layered cloud and a blue haze at the horizon.",
+    "caption": "Sun and layers of cloud above a blue haze.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "diagonal-limb",
+    "asset": "1480065589272-871DYYRB14ETVR9O127J",
+    "alt": "A bright diagonal edge of the Earth against a dark sky, with the ground in deep shadow.",
+    "caption": "The edge of the Earth, tilted across the frame.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "blue-haze-over-mountains",
+    "asset": "1480065615778-LPVSAOEDUFRD9CPZ6LZF",
+    "alt": "A thin blue band of atmosphere over hazy mountains below a dark sky.",
+    "caption": "A thin blue band above hazy mountains.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "curved-horizon-snowy-peak",
+    "asset": "1480065681293-MXAX97PVYHNLLAIZCWOO",
+    "alt": "A clearly curved horizon with brown land, a snowy peak and a glowing atmosphere.",
+    "caption": "A snowy peak below a curving horizon.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "dark-cloud-limb",
+    "asset": "1480065744265-LUQLA5RSC6RXG0F61S8V",
+    "alt": "Dim grey cloud below a thin glowing blue edge of the atmosphere and a dark sky.",
+    "caption": "Grey cloud below a faint glow on the horizon.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "tilted-bright-limb",
+    "asset": "1480065796327-843I21B6Y37WUIVJ1ZBX",
+    "alt": "A strongly tilted frame showing bright cloud on the right and black sky on the left along the curve of the Earth.",
+    "caption": "The camera tumbles and the horizon tilts.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "golden-edge-clouds",
+    "asset": "1480065834601-ZGKS11ZFR9LR7EJZIJ2H",
+    "alt": "A tilted view with white cloud on the left and warm golden light along a dark horizon.",
+    "caption": "Warm light along a tilted horizon.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "streaky-sunset-horizon",
+    "asset": "1480065873219-X8BQ3D67N77PWAF5OH47",
+    "alt": "Streaky clouds lit with orange and gold at a low horizon beneath a blue-grey sky.",
+    "caption": "Streaky cloud glowing at a low horizon.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "desert-ridges-blue-sky",
+    "asset": "1480065909080-AE5UL85BXAU10GM6M5W9",
+    "alt": "Brown desert mountain ridges and a wide plain under a light blue sky with a few clouds.",
+    "caption": "Brown ridges and a wide plain from altitude.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "dark-rugged-mountains",
+    "asset": "1480065923427-QXK7K7RSG83W2YSQLYC7",
+    "alt": "Dark, rugged mountains with a flat plain behind and a thin pale horizon.",
+    "caption": "Dark rugged mountains with a flat plain behind.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "snowy-mountains-and-road",
+    "asset": "1480066222090-VF3B9I9PROPTAYPTL258",
+    "alt": "Snow-dusted mountains with a long straight road running across the valley below a cloudy sky.",
+    "caption": "Snow-dusted mountains and a long straight road.",
+    "tags": ["altitude"],
+    "flight": null
+  },
+  {
+    "id": "nasa-flight-path",
+    "asset": "1480155071188-BHQB22F3T8UD9OWBVPUU",
+    "alt": "Map of northern Utah with a red line showing the flight path of the 24 April 2010 test flight.",
+    "caption": "Flight path of the test flight on 24 April 2010.",
+    "tags": ["data"],
+    "flight": "nasa-student-contest",
+    "lowRes": true
+  },
+  {
+    "id": "nasa-chart-horizontal",
+    "asset": "1480155067798-254NV8KJDUWTM1L0L0CU",
+    "alt": "Line chart of several logged sensor readings plotted against time during preliminary testing.",
+    "caption": "Logged sensor readings from preliminary testing.",
+    "tags": ["data"],
+    "flight": "nasa-student-contest",
+    "lowRes": true
+  },
+  {
+    "id": "nasa-chart-vertical",
+    "asset": "1480155069650-XUVMR9RD1I8LW9W6NRW5",
+    "alt": "A second line chart of logged sensor readings from preliminary testing, with a different scale.",
+    "caption": "Another view of the logged readings.",
+    "tags": ["data"],
+    "flight": "nasa-student-contest",
+    "lowRes": true
+  },
+  {
+    "id": "nasa-team-daedalus-box",
+    "asset": "1480155071550-3GVVWLPJ27WJWK49PT85",
+    "alt": "A black carbon-fibre payload box with the words TEAM DAEDALUS on its front.",
+    "caption": "The payload box, labelled Team Daedalus.",
+    "tags": ["ground"],
+    "flight": "nasa-student-contest",
+    "lowRes": true
+  },
+  {
+    "id": "nasa-voltage-logger-schematic",
+    "asset": "1480155071875-HRELK3JMC8E7ACJFHEU8",
+    "alt": "Wiring schematic of a small data logger connected to a battery and a temperature probe.",
+    "caption": "Schematic of the voltage data logger.",
+    "tags": ["data"],
+    "flight": "nasa-student-contest",
+    "lowRes": true
+  },
+  {
+    "id": "nasa-all-set-to-fly",
+    "asset": "1480155069468-2A446QNE267TFAHMTPW2",
+    "alt": "A white balloon rising in a cloudy sky above a field with onlookers standing below.",
+    "caption": "All set to fly.",
+    "tags": ["ground"],
+    "flight": "nasa-student-contest",
+    "lowRes": true
+  },
+  {
+    "id": "nasa-balloon-filling",
+    "asset": "1480155069726-SCPZ6NX8JYJWYGZEC0TE",
+    "alt": "People kneel around a white balloon being filled on a sheet in sagebrush while another watches.",
+    "caption": "Balloon getting filled up.",
+    "tags": ["ground"],
+    "flight": "nasa-student-contest",
+    "lowRes": true
+  },
+  {
+    "id": "nasa-box-getting-ready",
+    "asset": "1480155069822-NDLLQ7LQTNHME2F9HJ6F",
+    "alt": "Close view of electronics and a camera laid out on a striped blanket.",
+    "caption": "Box getting ready.",
+    "tags": ["ground"],
+    "flight": "nasa-student-contest",
+    "lowRes": true
+  },
+  {
+    "id": "nasa-final-touches",
+    "asset": "1480155069995-1I3BJ8M20UG104XM1OC5",
+    "alt": "Students and adults gathered around a table of equipment, making final touches to the payload box.",
+    "caption": "Final touches to the box.",
+    "tags": ["crew"],
+    "flight": "nasa-student-contest",
+    "lowRes": true
+  },
+  {
+    "id": "crew-sonali",
+    "asset": "1525140885044-4R53BZI1MTAB0WW01QDP",
+    "alt": "Portrait of Sonali, smiling, with long wavy brown hair.",
+    "caption": "Sonali",
+    "tags": ["portrait"],
+    "flight": null,
+    "lowRes": true
+  },
+  {
+    "id": "crew-mihir",
+    "asset": "1525141106256-VO96RQLUBGLH22JUTK8T",
+    "alt": "Portrait of Mihir in front of a lake and mountains under a cloudy sky.",
+    "caption": "Mihir",
+    "tags": ["portrait"],
+    "flight": null,
+    "lowRes": true
+  },
+  {
+    "id": "crew-joy",
+    "asset": "1525183508412-J62AK7P4CNN8F257IJNR",
+    "alt": "Portrait of Joy in a striped shirt, smiling under a tree.",
+    "caption": "Joy",
+    "tags": ["portrait"],
+    "flight": null,
+    "lowRes": true
+  },
+  {
+    "id": "logo-high-altitude-science",
+    "asset": "1525418683361-CH8OS64H8O8R8J170DEF",
+    "alt": "High Altitude Science logo",
+    "caption": "High Altitude Science",
+    "tags": ["logo"],
+    "flight": null
+  },
+  {
+    "id": "logo-photog-adventures",
+    "asset": "1525418675944-4XIOS3XDQ9PY1ZD1ZZVX",
+    "alt": "Photog Adventures logo",
+    "caption": "Photog Adventures",
+    "tags": ["logo"],
+    "flight": null
+  },
+  {
+    "id": "logo-byonics",
+    "asset": "1525418698406-D7GLU84QXJPTSFLORFZD",
+    "alt": "Byonics logo",
+    "caption": "Byonics",
+    "tags": ["logo"],
+    "flight": null
+  },
+  {
+    "id": "logo-vinewave",
+    "asset": "1525418720141-RQ1XLQ1BU5V7YO7OJGQO",
+    "alt": "Vinewave logo",
+    "caption": "Vinewave",
+    "tags": ["logo"],
+    "flight": null
+  }
+]

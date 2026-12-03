@@ -1,0 +1,52 @@
+{
+  "slug": "nasa-student-contest",
+  "order": 4,
+  "title": "NASA student science contest",
+  "kicker": "2010 \u00b7 Mentoring four students",
+  "summary": "We helped four Utah students build a stratosphere experiment that made the final four in the country.",
+  "dateLabel": "2010",
+  "year": 2010,
+  "cover": null,
+  "readout": [
+    {
+      "label": "Year",
+      "value": "2010"
+    },
+    {
+      "label": "Students mentored",
+      "value": "4, from Tooele County, Utah"
+    },
+    {
+      "label": "Result",
+      "value": "Selected as one of the final 4 across US schools"
+    },
+    {
+      "label": "Test flight",
+      "value": "24 April 2010"
+    },
+    {
+      "label": "The question",
+      "value": "Does more water vapour in the stratosphere mean more heat transfer?"
+    }
+  ],
+  "story": [
+    "In 2010 NASA announced a competition for school kids: submit a science experiment, and if it is selected it will be flown to the stratosphere on a NASA high-altitude balloon launched from a NASA centre in Ohio. Team ESA took up the challenge and mentored a group of four students from Tooele County, Utah.",
+    "Our experiment was built on a theory: that more water vapour in the stratosphere leads to more heat transfer, and with it more global warming. We guided the students as they designed a payload to measure that heat transfer in the stratosphere and log it on an on-board data logger.",
+    "Our submission was picked as one of the final four across US schools, and we were invited to the NASA centre in Ohio to fly our payload on a NASA balloon.",
+    "The pictures below come from the preliminary testing, including a test flight on 24 April 2010. They are small, old images, so we have kept them small rather than blow them up."
+  ],
+  "photos": [
+    "nasa-flight-path",
+    "nasa-team-daedalus-box",
+    "nasa-voltage-logger-schematic",
+    "nasa-chart-horizontal",
+    "nasa-chart-vertical",
+    "nasa-all-set-to-fly",
+    "nasa-balloon-filling",
+    "nasa-box-getting-ready",
+    "nasa-final-touches"
+  ],
+  "videos": [],
+  "links": [],
+  "photosTitle": "From the test bench and the field."
+}

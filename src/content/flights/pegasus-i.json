@@ -1,0 +1,37 @@
+{
+  "slug": "pegasus-i",
+  "order": 1,
+  "title": "Pegasus I",
+  "kicker": "Programme · 4 flights",
+  "summary": "Four flights chasing 100,000 feet on a tiny budget. The very first one launched beautifully and came down somewhere we couldn't reach.",
+  "dateLabel": "2009",
+  "year": 2009,
+  "cover": "balloon-filled-group",
+  "readout": [
+    { "label": "Goal", "value": "100,000 ft burst altitude, cheaply and consistently" },
+    { "label": "Flights", "value": "4" },
+    { "label": "First launch", "value": "Southern end of Utah Lake, Utah" },
+    { "label": "First landing", "value": "Atop a 10,000 ft mountain, Carbon County, Utah" },
+    { "label": "Flight 1 payload", "value": "Not recovered. Still up there." }
+  ],
+  "story": [
+    "High-altitude helium ballooning has been around for more than 30 years. When a couple of students from a well-regarded university flew a balloon to the stratosphere as a science project, it got us hooked, and in 2009 we started building helium-powered space flights of our own. Pegasus was the first programme we flew.",
+    "Pegasus I was about one thing: reaching 100,000 feet burst altitude at very low cost, and doing it again and again. Team ESA, as we were known back then (eXtreme Space Adventures), flew four flights as part of it.",
+    "The very first flight launched successfully, then landed on top of a 10,000-foot mountain in Utah's Carbon County, where nobody could reach it. As far as we know it is still lying up there, waiting for us to visit one of these days.",
+    "Before flying anything precious we ran a test flight to see whether our engineering was good enough to land a payload without damaging the equipment inside. We flew a dozen eggs. Five broke and seven stayed intact, and we called that a success."
+  ],
+  "photos": [
+    "launch-balloon-suv",
+    "payload-box-on-blanket",
+    "payload-case-on-tarp",
+    "balloon-envelope-unrolled",
+    "balloon-filled-group",
+    "two-crew-hold-balloon",
+    "coloured-balloons-on-payload",
+    "suv-mountain-overlook",
+    "snowy-road-sign",
+    "buckskin-ridge-map"
+  ],
+  "videos": ["iucyTTQyikE", "FsPOU69D8vc"],
+  "links": []
+}

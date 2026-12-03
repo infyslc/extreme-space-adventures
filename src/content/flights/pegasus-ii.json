@@ -1,0 +1,39 @@
+{
+  "slug": "pegasus-ii",
+  "order": 2,
+  "title": "Pegasus II",
+  "kicker": "The flight that came home",
+  "summary": "Our first fully successful flight: 108,000 feet, 64 miles downrange, and photographs of the curve of the Earth.",
+  "dateLabel": "Nov 2009",
+  "year": 2009,
+  "cover": "curve-wispy-cirrus",
+  "readout": [
+    { "label": "Peak altitude", "value": "108,000 ft" },
+    { "label": "Distance from launch", "value": "64 miles" },
+    { "label": "Launch site", "value": "Fort Collins, Colorado (north of Denver)" },
+    { "label": "Tracking", "value": "Mobile phone and SPOT messenger" },
+    { "label": "Outcome", "value": "Recovered, with photos of the Earth" }
+  ],
+  "story": [
+    "Pegasus II was the first flight that went all the way and came back: launched from Fort Collins, Colorado, north of Denver, in November 2009. It reached 108,000 feet and landed 64 miles from where it started.",
+    "A mobile phone and a SPOT messenger helped us find the payload after it touched down. It brought back spectacular photographs of the Earth.",
+    "Scroll down for the pictures: the balloon going up, the farmland sliding away, the sky turning black, and two of us in the long grass next to the payload at the touchdown point."
+  ],
+  "photos": [
+    "balloon-70-percent",
+    "farmland-from-above",
+    "hazy-plains",
+    "plains-in-haze-wide",
+    "blue-horizon-cloud-bands",
+    "mountains-and-plains",
+    "curve-deck-of-cloud",
+    "curve-patchy-cloud",
+    "curve-wispy-cirrus",
+    "curve-bright-clouds",
+    "curve-rainbow-edge",
+    "curve-black-sky",
+    "touchdown-point"
+  ],
+  "videos": ["TkPWQRg0kv8"],
+  "links": []
+}

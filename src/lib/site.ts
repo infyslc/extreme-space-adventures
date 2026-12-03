@@ -1,0 +1,37 @@
+export const SITE = {
+  name: "ofto space",
+  legalName: "Ofto Space",
+  formerName: "eXtreme Space Adventures",
+  tagline: "fly with us",
+  description:
+    "A small crew of space enthusiasts in Salt Lake City, Utah, sending helium balloons, cameras and homemade experiments to the edge of space since 2009.",
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://ofto.space").replace(/\/$/, ""),
+  email: "info@extremespaceadventures.com",
+  location: "Salt Lake City, Utah",
+  founded: 2009,
+  social: [
+    {
+      name: "Facebook",
+      label: "eXtreme Space Adventures on Facebook",
+      href: "https://www.facebook.com/profile.php?id=1266941900030284",
+    },
+    {
+      name: "Instagram",
+      label: "@xtrmeadventures on Instagram",
+      href: "https://instagram.com/xtrmeadventures",
+    },
+  ],
+} as const;
+
+export const NAV = [
+  { href: "/flights", label: "Flights" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/videos", label: "Videos" },
+  { href: "/crew", label: "Crew" },
+  { href: "/friends", label: "Friends" },
+  { href: "/about", label: "About" },
+] as const;
+
+export function absoluteUrl(path = "/") {
+  return `${SITE.url}${path.startsWith("/") ? path : `/${path}`}`;
+}

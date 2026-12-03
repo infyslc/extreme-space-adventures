@@ -1,0 +1,23 @@
+{
+  "slug": "pegasus-iii",
+  "order": 3,
+  "title": "Pegasus III",
+  "kicker": "An artist's request",
+  "summary": "A French artist asked us to fly his camera up high and drop it at just the right angle so it would spin on the way down.",
+  "dateLabel": "Date to be confirmed",
+  "year": null,
+  "cover": "arms-out-with-balloon",
+  "readout": [
+    { "label": "Asked by", "value": "Maxime Rossi, French artist" },
+    { "label": "Payload", "value": "His HD video camera" },
+    { "label": "The brief", "value": "Drop it at a specific angle so it rotates on the way down" },
+    { "label": "What it should see", "value": "The Sun and the Earth in circular rotation" }
+  ],
+  "story": [
+    "Not every flight starts with our own idea. Pegasus III began as a request from the French artist Maxime Rossi, who asked Team ESA to fly his HD video camera to high altitude and then release it at a specific angle.",
+    "The point of the angle: it makes the camera pick up a rotating motion as it falls, so that it films the Sun and the Earth in circular rotation."
+  ],
+  "photos": ["black-bag-on-sheet", "arms-out-with-balloon", "red-balloon-in-sky", "crouching-with-payload"],
+  "videos": [],
+  "links": [{ "label": "Maxime Rossi", "href": "http://www.maximerossi.com" }]
+}

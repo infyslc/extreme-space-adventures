@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sonali",
+    "name": "Sonali",
+    "role": "Managing Director",
+    "photo": "crew-sonali",
+    "bio": "With a deep passion for helping people, Sonali leads the crew and keeps it moving toward its goal of making near-space flight accessible to everyone. A strong background in program management, organisation and leadership makes her a true inspiration."
+  },
+  {
+    "id": "mihir",
+    "name": "Mihir",
+    "role": "Flight Engineering Advisor",
+    "photo": "crew-mihir",
+    "bio": "Co-founder of the original eXtreme Space Adventures group, Mihir is now technical advisor to the crew, lending years of near-space flight experience and engineering know-how. He loves to talk about new ideas, space possibilities and ways to improve flights. A licensed HAM radio operator, he oversees flight communications and navigation."
+  },
+  {
+    "id": "jonathan",
+    "name": "Jonathan",
+    "role": "Flight Director",
+    "photo": null,
+    "bio": "Co-founder of eXtreme Space Adventures: a pilot, an astronomer, a software architect, a radio enthusiast and an amateur physicist. Jonathan is the blend of skills, knowledge and experience you want on a flight team, with a deep understanding of the subject and years of near-space ballooning behind him."
+  },
+  {
+    "id": "joy",
+    "name": "Joy",
+    "role": "Social media lead",
+    "photo": "crew-joy",
+    "bio": "A software engineer with a passion for space flight, Joy leads the crew's social media. Joy brings a fresh perspective, new ideas for flights and events, and enjoys meeting new people, making friends and travelling."
+  }
+]

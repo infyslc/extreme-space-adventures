@@ -1,0 +1,12 @@
+{
+  "partners": [
+    { "name": "Photog Adventures", "logo": "logo-photog-adventures", "href": "http://www.photogadventures.com", "plate": "light", "note": "Utah astrophotographers, and our partners on the Milky Way flights." },
+    { "name": "High Altitude Science", "logo": "logo-high-altitude-science", "href": null, "plate": "light", "note": null },
+    { "name": "Byonics", "logo": "logo-byonics", "href": null, "plate": "dark", "note": null },
+    { "name": "Vinewave", "logo": "logo-vinewave", "href": null, "plate": "light", "note": null }
+  ],
+  "thanks": [
+    { "name": "Maxime Rossi", "href": "http://www.maximerossi.com", "text": "For trusting us to fly his camera." },
+    { "name": "The four Tooele County students", "href": null, "text": "For an experiment and a lot of enthusiasm in the NASA student contest." }
+  ]
+}
