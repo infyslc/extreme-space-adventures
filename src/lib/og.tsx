@@ -33,18 +33,18 @@ export async function renderOg({ title, kicker, cover }: { title: string; kicker
             position: "absolute",
             inset: 0,
             display: "flex",
-            background: "linear-gradient(180deg, rgba(3,5,11,0.35) 0%, rgba(3,5,11,0.15) 40%, rgba(3,5,11,0.92) 100%)",
+            background: "linear-gradient(180deg, rgba(3,5,11,0.35) 0%, rgba(3,5,11,0.15) 40%, rgba(3,5,11,0.55) 72%, rgba(3,5,11,0.94) 100%)",
           }}
         />
         <div style={{ position: "absolute", left: 72, right: 72, bottom: 64, display: "flex", flexDirection: "column" }}>
-          <div style={{ display: "flex", fontSize: 26, letterSpacing: 6, textTransform: "uppercase", color: "#5fd4c8" }}>{kicker}</div>
+          <div style={{ display: "flex", fontSize: 26, letterSpacing: 6, textTransform: "uppercase", color: "#5fd4c8", textShadow: "0 1px 10px rgba(3,5,11,0.85)" }}>{kicker}</div>
           <div style={{ display: "flex", marginTop: 18, fontSize: title.length > 28 ? 68 : 84, fontWeight: 700, lineHeight: 1.05, color: "#ffffff", maxWidth: 1000 }}>
             {title}
           </div>
           <div style={{ display: "flex", alignItems: "center", marginTop: 28, fontSize: 30, color: "#aebbd2" }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={wordmark} alt="" width={Math.round(WORDMARK_HEIGHT * WORDMARK_RATIO)} height={WORDMARK_HEIGHT} />
-            <span style={{ marginLeft: 28, fontSize: 26 }}>extremespaceadventures.com</span>
+            <span style={{ marginLeft: 28, fontSize: 26, color: "#d3ddef", textShadow: "0 1px 10px rgba(3,5,11,0.85)" }}>extremespaceadventures.com</span>
           </div>
         </div>
       </div>
