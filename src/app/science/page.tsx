@@ -30,7 +30,7 @@ export default function SciencePage() {
             How a balloon gets to <span className="serif-accent">the edge of space.</span>
           </>
         }
-        lead="Into the stratosphere with no rocket, no engine and no steering: just helium, thinning air and a lot of patience. Here is the physics of a high-altitude balloon flight, and what a day of flying one feels like."
+        lead="No rocket, no engine, no steering: just helium, thinning air and a lot of patience. Here is the physics of a high-altitude balloon flight, and what a day of flying one feels like."
         trail={[{ name: "The Science", href: "/science" }]}
         cover="curve-bright-clouds"
         seed={14}
