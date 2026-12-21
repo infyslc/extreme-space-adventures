@@ -10,7 +10,7 @@
   "readout": [
     { "label": "Goal", "value": "100,000 ft burst altitude, cheaply and consistently" },
     { "label": "Flights", "value": "4" },
-    { "label": "First launch", "value": "Southern end of Utah Lake, Utah" },
+    { "label": "First launch", "value": "Eureka, Utah (southern end of Utah Lake area)" },
     { "label": "First landing", "value": "Atop a 10,000 ft mountain, Carbon County, Utah" },
     { "label": "Flight 1 payload", "value": "Not recovered. Still up there." }
   ],

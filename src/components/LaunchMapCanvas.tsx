@@ -27,8 +27,13 @@ function popupContent(site: LaunchSite) {
     box.className = "launch-popup-launch";
     const t = document.createElement("p");
     t.className = "launch-popup-name";
-    t.textContent = l.project ?? l.note ?? "Launch";
+    t.textContent = l.project ?? "Launch";
     box.appendChild(t);
+    if (l.note) {
+      const n = document.createElement("p");
+      n.textContent = l.note;
+      box.appendChild(n);
+    }
     const facts = [l.year && `Year: ${l.year}`, l.altitude && `Altitude: ${l.altitude}`].filter(Boolean) as string[];
     for (const f of facts) {
       const p = document.createElement("p");

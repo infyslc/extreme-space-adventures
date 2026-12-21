@@ -40,7 +40,7 @@ export function LaunchMapSection() {
               <ul className="mt-5 grid gap-4">
                 {site.launches.map((l, i) => {
                   const f = flightTitle(l.flight);
-                  const name = l.project ?? l.note ?? "Launch";
+                  const name = l.project ?? "Launch";
                   return (
                     <li key={i} className="border-t border-line/70 pt-4">
                       <p className="font-display font-semibold text-white">
@@ -52,6 +52,8 @@ export function LaunchMapSection() {
                           name
                         )}
                       </p>
+                      {l.note && <p className="mt-1 text-sm text-muted">{l.note}</p>}
+                      {(l.year || l.altitude || l.landing) && (
                       <dl className="mt-2 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm">
                         {l.year && (
                           <>
@@ -72,6 +74,7 @@ export function LaunchMapSection() {
                           </>
                         )}
                       </dl>
+                      )}
                       {l.tentative && <p className="mt-2 text-xs text-faint">Launch spot to be confirmed.</p>}
                     </li>
                   );
