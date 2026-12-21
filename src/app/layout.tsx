@@ -28,7 +28,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "ofto space | Helium balloons to the edge of space",
+    default: "ofto space | Helium balloons into the stratosphere",
     template: "%s | ofto space",
   },
   description: SITE.description,
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     locale: "en_US",
     url: "/",
-    title: "ofto space | Helium balloons to the edge of space",
+    title: "ofto space | Helium balloons into the stratosphere",
     description: SITE.description,
   },
   twitter: { card: "summary_large_image" },

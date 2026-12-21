@@ -1,6 +1,6 @@
 # ofto space
 
-The website for ofto space (formerly eXtreme Space Adventures, a.k.a. Team ESA): a hobby project by a few friends in Salt Lake City, Utah who send helium balloons, cameras and homemade experiments to the edge of space. Flying since 2009.
+The website for ofto space (formerly eXtreme Space Adventures, a.k.a. Team ESA): a hobby project by a few friends in Salt Lake City, Utah who send helium balloons, cameras and homemade experiments into the stratosphere. Flying since 2009.
 
 Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · content as JSON in the repo · deployed on Vercel.
 

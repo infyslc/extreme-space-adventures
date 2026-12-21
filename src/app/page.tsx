@@ -15,7 +15,7 @@ import { CREW, FLIGHTS, FRIENDS, getFlight, getVideo, photo } from "@/lib/conten
 import { SITE, UTAH_FIRST } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "ofto space | Helium balloons to the edge of space" },
+  title: { absolute: "ofto space | Helium balloons into the stratosphere" },
   description: `${SITE.description} ${UTAH_FIRST.claim}`,
   alternates: { canonical: "/" },
 };
@@ -77,7 +77,7 @@ export default function HomePage() {
           </h1>
           <p className="lead mt-6 [text-shadow:0_1px_14px_rgb(3_5_11/0.85)] animate-rise !text-text/85 md:text-xl" style={{ animationDelay: "160ms" }}>
             ofto space is a small crew of space enthusiasts sending helium balloons, cameras and homemade experiments
-            more than 100,000 feet up. We have been at it since {SITE.founded}, and this is our logbook.
+            roughly 75,000 to 108,000 feet up. We have been at it since {SITE.founded}, and this is our logbook.
           </p>
           <p className="mt-7 animate-rise" style={{ animationDelay: "200ms" }}>
             <Link
@@ -171,7 +171,7 @@ export default function HomePage() {
       </Section>
 
       <Section
-        eyebrow="The science"
+        eyebrow="Into the stratosphere"
         title={
           <>
             How does a balloon get <span className="serif-accent">that high?</span>

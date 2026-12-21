@@ -11,7 +11,7 @@ import { SITE } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "About",
   description:
-    "ofto space is a hobby project run by space enthusiasts in Salt Lake City, Utah: helium balloons, cameras, sensors and experiments flown to the edge of space since 2009.",
+    "ofto space is a hobby project run by space enthusiasts in Salt Lake City, Utah: helium balloons, cameras, sensors and experiments flown into the stratosphere since 2009.",
   path: "/about",
 });
 

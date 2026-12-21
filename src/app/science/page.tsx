@@ -13,8 +13,8 @@ import { pageMetadata } from "@/lib/seo";
 import { UTAH_FIRST, absoluteUrl } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "The Science",
-  description: `${UTAH_FIRST.claim} How an amateur helium balloon climbs to near space, what happens when it bursts, and how we track it, find it and bring it home.`,
+  title: "The Science: Into the Stratosphere",
+  description: `${UTAH_FIRST.claim} How an amateur helium balloon climbs into the stratosphere and to near space, what happens when it bursts, and how we track it, find it and bring it home.`,
   path: "/science",
 });
 
@@ -183,7 +183,7 @@ export default function SciencePage() {
             "@context": "https://schema.org",
             "@type": "Article",
             headline: "How a balloon gets to the edge of space",
-            description: `${UTAH_FIRST.claim} How an amateur helium balloon climbs to near space, bursts, and is tracked and recovered.`,
+            description: `${UTAH_FIRST.claim} How an amateur helium balloon climbs into the stratosphere, bursts, and is tracked and recovered.`,
             url: absoluteUrl("/science"),
             image: absoluteUrl("/science/opengraph-image"),
             inLanguage: "en-US",

@@ -25,7 +25,7 @@ export default function FlightsPage() {
             Every launch, <span className="serif-accent">written down.</span>
           </>
         }
-        lead="Since 2009 we have been sending helium balloons to the edge of space. This is the logbook: what we flew, where it went, and what came back."
+        lead="Since 2009 we have been sending helium balloons into the stratosphere. This is the logbook: what we flew, where it went, and what came back."
         trail={[{ name: "Flights", href: "/flights" }]}
         cover="curve-deck-of-cloud"
         seed={5}
