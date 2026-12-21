@@ -142,4 +142,3 @@ export const LAUNCH_SITES = launchesJson.sites as LaunchSite[];
 export const LAUNCHES_IN_ORDER = LAUNCH_SITES.flatMap((site) => site.launches.map((launch) => ({ site, launch }))).sort(
   (a, b) => a.launch.order - b.launch.order,
 );
-export const LAUNCHES_UNPLACED = launchesJson.unplaced;

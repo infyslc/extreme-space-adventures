@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Section } from "./Section";
 import { LaunchMapLoader } from "./LaunchMapLoader";
-import { LAUNCH_SITES, LAUNCHES_IN_ORDER, LAUNCHES_UNPLACED, FLIGHTS } from "@/lib/content";
+import { LAUNCH_SITES, LAUNCHES_IN_ORDER, FLIGHTS } from "@/lib/content";
 
 export function LaunchMapSection() {
   const flightTitle = (slug?: string) => FLIGHTS.find((f) => f.slug === slug);
@@ -76,7 +76,7 @@ export function LaunchMapSection() {
         })}
       </ol>
       <p className="mt-8 max-w-2xl text-sm text-faint">
-        {LAUNCHES_UNPLACED} Landing spots on the map are approximate. The{" "}
+        Landing spots on the map are approximate. The{" "}
         <Link href="/flights" className="text-teal underline underline-offset-4 hover:text-white">
           flight log
         </Link>{" "}
