@@ -119,13 +119,14 @@ export const FLIGHT_TITLE: Record<string, string> = Object.fromEntries(FLIGHTS.m
 import launchesJson from "@/content/launches.json";
 
 export type Launch = {
+  order: number;
   project?: string;
   note?: string;
   year?: string;
   altitude?: string;
   landing?: string;
   flight?: string;
-  tentative?: boolean;
+  landingPoint?: { label: string; lat: number; lon: number; exact?: boolean };
 };
 export type LaunchSite = {
   id: string;
@@ -136,7 +137,9 @@ export type LaunchSite = {
   radiusMiles?: number;
   summary: string;
   launches: Launch[];
-  landing?: { label: string; lat: number; lon: number };
 };
 export const LAUNCH_SITES = launchesJson.sites as LaunchSite[];
+export const LAUNCHES_IN_ORDER = LAUNCH_SITES.flatMap((site) => site.launches.map((launch) => ({ site, launch }))).sort(
+  (a, b) => a.launch.order - b.launch.order,
+);
 export const LAUNCHES_UNPLACED = launchesJson.unplaced;

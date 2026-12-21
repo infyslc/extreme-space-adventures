@@ -45,12 +45,6 @@ function popupContent(site: LaunchSite) {
       p.textContent = l.landing;
       box.appendChild(p);
     }
-    if (l.tentative) {
-      const p = document.createElement("p");
-      p.className = "launch-popup-meta";
-      p.textContent = "Launch spot to be confirmed";
-      box.appendChild(p);
-    }
     root.appendChild(box);
   }
   return root;
@@ -89,16 +83,29 @@ export default function LaunchMapCanvas({ sites }: { sites: LaunchSite[] }) {
         }).addTo(map);
         bounds.extend(here.toBounds(site.radiusMiles * MILE * 2));
       }
-      if (site.landing) {
-        const land = L.latLng(site.landing.lat, site.landing.lon);
+      for (const l of site.launches) {
+        const lp = l.landingPoint;
+        if (!lp) continue;
+        const land = L.latLng(lp.lat, lp.lon);
         bounds.extend(land);
-        L.polyline([here, land], { color: "#5fd4c8", weight: 1.5, dashArray: "5 7", opacity: 0.8, interactive: false }).addTo(map);
-        L.circleMarker(land, { radius: 7, color: "#5fd4c8", weight: 2, fillColor: "#03050b", fillOpacity: 0.9 })
+        L.polyline([here, land], { color: "#5fd4c8", weight: 1.5, dashArray: "5 7", opacity: 0.7, interactive: false }).addTo(map);
+        L.circleMarker(land, {
+          radius: lp.exact ? 6 : 7,
+          color: "#5fd4c8",
+          weight: 2,
+          fillColor: lp.exact ? "#5fd4c8" : "#03050b",
+          fillOpacity: 0.9,
+        })
+          .bindTooltip(l.project ?? "Landing", { direction: "top", offset: [0, -6] })
           .bindPopup(() => {
+            const box = document.createElement("div");
+            const t = document.createElement("p");
+            t.className = "launch-popup-name";
+            t.textContent = `${l.project ?? "Launch"}: landing`;
             const p = document.createElement("p");
-            p.className = "launch-popup-name";
-            p.textContent = site.landing!.label;
-            return p;
+            p.textContent = lp.label;
+            box.append(t, p);
+            return box;
           })
           .addTo(map);
       }
