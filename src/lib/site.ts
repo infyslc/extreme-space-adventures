@@ -5,7 +5,7 @@ export const SITE = {
   tagline: "fly with us",
   description:
     "A small crew of space enthusiasts in Salt Lake City, Utah, sending helium balloons, cameras and homemade experiments to the edge of space since 2009.",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://ofto.space").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://extremespaceadventures.com").replace(/\/$/, ""),
   email: "info@extremespaceadventures.com",
   location: "Salt Lake City, Utah",
   founded: 2009,

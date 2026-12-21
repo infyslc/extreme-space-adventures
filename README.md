@@ -35,10 +35,10 @@ All are optional. The site builds and runs without any of them.
 
 | Variable | Purpose |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Canonical origin for metadata, sitemap, Open Graph. Defaults to `https://ofto.space`. |
+| `NEXT_PUBLIC_SITE_URL` | Canonical origin for metadata, sitemap, Open Graph. Defaults to `https://extremespaceadventures.com`. |
 | `RESEND_API_KEY` | Enables delivery of the contact form through [Resend](https://resend.com). Without it the form shows an "email us directly" panel with the message pre-filled in a `mailto:` link, so nothing is lost. |
 | `CONTACT_TO_EMAIL` | Where messages go. Defaults to `info@extremespaceadventures.com`. |
-| `CONTACT_FROM_EMAIL` | Sender, for example `ofto space <hello@ofto.space>`. Must be on a domain verified in Resend. Defaults to Resend's `onboarding@resend.dev`, which only delivers to the Resend account owner, so use it for testing only. |
+| `CONTACT_FROM_EMAIL` | Sender, for example `ofto space <hello@extremespaceadventures.com>`. Must be on a domain verified in Resend. Defaults to Resend's `onboarding@resend.dev`, which only delivers to the Resend account owner, so use it for testing only. |
 | `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` | Optional [Cloudflare Turnstile](https://www.cloudflare.com/products/turnstile/). Set both or neither. |
 
 Contact form spam protection that is always on: a hidden honeypot field, a minimum fill time of 3 seconds, a same-origin check, a rate limit (5 messages per 15 minutes per IP, per server instance), and rejection of messages with more than two links. The rate limit is in memory, so Turnstile is the stronger option if spam appears.
@@ -74,7 +74,7 @@ Better originals of any of these would improve the NASA contest page and the cre
 
 Defined in `next.config.ts` from `src/lib/redirects.ts`, all 301, all single hop (verified by `npm run check:redirects`).
 
-Hosts: `www.ofto.space`, `extremespaceadventures.com` and `www.extremespaceadventures.com` redirect to `https://ofto.space`, keeping the path (and mapping old paths first).
+Hosts: `www.extremespaceadventures.com`, `ofto.space` and `www.ofto.space` redirect to `https://extremespaceadventures.com`, keeping the path (and mapping old paths first). The canonical host is `extremespaceadventures.com` (no www), which is never redirected to another host, and `*.vercel.app` deployment URLs are not redirected either, so there are no redirect loops.
 
 | Old path | New path |
 | --- | --- |
@@ -100,22 +100,24 @@ Hosts: `www.ofto.space`, `extremespaceadventures.com` and `www.extremespaceadven
 
 ### Resend
 
-1. Create a Resend account, then Domains, Add Domain, and add `ofto.space` (or a subdomain such as `send.ofto.space`).
+1. Create a Resend account, then Domains, Add Domain, and add `extremespaceadventures.com` (or a subdomain such as `send.extremespaceadventures.com`).
 2. Resend shows DKIM, SPF and return-path records. Add them in Cloudflare as DNS-only records. Only add the records Resend asks for, and do not edit or replace the existing Google Workspace MX and SPF records. If there is already an SPF TXT record, merge Resend's `include:` into it rather than adding a second SPF record.
 3. Create an API key, put it in `RESEND_API_KEY`, set `CONTACT_FROM_EMAIL` to an address on the verified domain, redeploy.
 
 ## Domain cutover
 
-The email for both domains is Google Workspace. Do not touch MX, SPF, DKIM, DMARC or any verification TXT records at any point. Keep the old Squarespace plan active until the new site is live and checked.
+The canonical domain is `https://extremespaceadventures.com` (no www). `www.extremespaceadventures.com`, `ofto.space` and `www.ofto.space` all redirect to it (see "Redirects"). Email is Google Workspace: do not touch the MX records or any TXT records (SPF, DKIM, DMARC, verification) at any point. Keep the old Squarespace plan active until the new site is live and checked.
 
-1. A day ahead, lower the TTL on the `ofto.space` A, AAAA and CNAME records you are about to change to 300 seconds in Cloudflare.
-2. In Vercel, project Settings, Domains, add `ofto.space` and set it as the primary domain. Add `www.ofto.space`, `extremespaceadventures.com` and `www.extremespaceadventures.com` as well. The host redirects are already in `next.config.ts`, so you can leave them as plain domains on the project (or set them to redirect in the Vercel UI, which is equivalent).
-3. In Cloudflare DNS for `ofto.space`: replace the Squarespace A and CNAME records for the apex and `www` with the values Vercel shows (typically apex `A 76.76.21.21` and `www CNAME cname.vercel-dns.com`). Set both records to DNS only (grey cloud) so Vercel can issue the certificate. Once the certificate is issued you can turn the proxy back on if you want, but DNS only is simplest and recommended.
-4. At GoDaddy, where `extremespaceadventures.com` is hosted, change the apex A record and the `www` CNAME to the same Vercel values. Leave its MX records and the Microsoft 365 verification TXT record alone.
-5. Wait for Vercel to show a valid configuration for all four domains, then run `BASE_URL=https://ofto.space npm run check:links` and check by hand that `https://extremespaceadventures.com/ofto-team` lands on `https://ofto.space/crew`.
-6. In Google Search Console add `ofto.space` as a property, submit `https://ofto.space/sitemap.xml`, and use Change of Address for `extremespaceadventures.com` if it is verified there.
-7. Update the profile names and links on Facebook and Instagram to ofto space and the new URL.
-8. Once everything has been fine for a week or two, cancel the Squarespace plan. First confirm whether either domain is registered through Squarespace, and transfer the registration if so, since cancelling would not otherwise be safe.
+1. In Vercel, project Settings, Domains, add `extremespaceadventures.com` and set it as the primary domain. Add `www.extremespaceadventures.com`, `ofto.space` and `www.ofto.space` as well. The host redirects are already in `next.config.ts`, so these can stay as plain domains on the project (or be set to redirect in the Vercel UI, which is equivalent).
+2. At GoDaddy, DNS for `extremespaceadventures.com`:
+   - `A` record, name `@`, value `216.150.1.1`
+   - `CNAME` record, name `www`, value `9382d1e2cbcb633d.vercel-dns-016.com`
+   - Keep every existing MX and TXT record for Google Workspace email as is.
+3. For `ofto.space` (and `www.ofto.space`), point the apex and `www` at Vercel using the values Vercel shows for the project, so the redirect to the canonical domain keeps working. Leave its MX and TXT records alone. Lower the TTL on the records you change to 300 seconds a day ahead.
+4. Wait for Vercel to show a valid configuration for all four domains, then run `BASE_URL=https://extremespaceadventures.com npm run check:links` and check by hand that `https://ofto.space/ofto-team` and `https://www.extremespaceadventures.com/ofto-team` land on `https://extremespaceadventures.com/crew`.
+5. In Google Search Console add `extremespaceadventures.com` as a property, submit `https://extremespaceadventures.com/sitemap.xml`, and use Change of Address for `ofto.space` if it is verified there.
+6. Update the profile names and links on Facebook and Instagram to the new URL.
+7. Once everything has been fine for a week or two, cancel the Squarespace plan. First confirm whether either domain is registered through Squarespace, and transfer the registration if so, since cancelling would not otherwise be safe.
 
 ## Accessibility, SEO and privacy notes
 

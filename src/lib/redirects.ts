@@ -1,4 +1,4 @@
-export const CANONICAL_ORIGIN = "https://ofto.space";
+export const CANONICAL_ORIGIN = "https://extremespaceadventures.com";
 
 /** Old Squarespace URLs -> new URLs. Destinations may carry a #fragment. */
 export const LEGACY_REDIRECTS: ReadonlyArray<readonly [string, string]> = [
@@ -27,7 +27,7 @@ export const LEGACY_REDIRECTS: ReadonlyArray<readonly [string, string]> = [
 ];
 
 export const ALIAS_HOSTS = [
-  "www.ofto.space",
-  "extremespaceadventures.com",
   "www.extremespaceadventures.com",
+  "ofto.space",
+  "www.ofto.space",
 ] as const;

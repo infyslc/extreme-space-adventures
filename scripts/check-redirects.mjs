@@ -3,7 +3,7 @@
 import http from "node:http";
 
 const BASE = new URL(process.env.BASE_URL ?? "http://localhost:3100");
-const CANONICAL = "https://ofto.space";
+const CANONICAL = "https://extremespaceadventures.com";
 
 const LEGACY = {
   "/home": "/",
@@ -52,12 +52,16 @@ for (const [from, to] of Object.entries(LEGACY)) {
   expect(`legacy ${from}`, got, 301, to);
 }
 
-for (const host of ["www.ofto.space", "extremespaceadventures.com", "www.extremespaceadventures.com"]) {
+for (const host of ["www.extremespaceadventures.com", "ofto.space", "www.ofto.space"]) {
   expect(`${host} /`, await request("/", host), 301, CANONICAL);
   expect(`${host} /gallery`, await request("/gallery", host), 301, `${CANONICAL}/gallery`);
   expect(`${host} legacy /ofto-team`, await request("/ofto-team", host), 301, `${CANONICAL}/crew`);
   expect(`${host} legacy /nasa-contest`, await request("/nasa-contest", host), 301, `${CANONICAL}/flights/nasa-student-contest`);
 }
+
+expect("apex /", await request("/", "extremespaceadventures.com"), 200);
+expect("apex /gallery", await request("/gallery", "extremespaceadventures.com"), 200);
+expect("apex legacy /ofto-team", await request("/ofto-team", "extremespaceadventures.com"), 301, "/crew");
 
 for (const keep of ["/", "/gallery", "/videos", "/contact", "/flights", "/crew", "/friends", "/about", "/privacy"]) {
   expect(`kept ${keep}`, await request(keep), 200);

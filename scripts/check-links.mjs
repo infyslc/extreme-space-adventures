@@ -33,7 +33,7 @@ while (queue.length) {
   const refs = [...html.matchAll(/(?:href|src)="([^"]+)"/g)].map((m) => decode(m[1]));
   for (const ref of refs) {
     if (/^(mailto:|tel:|https?:|data:|javascript:)/.test(ref)) {
-      if (ref.startsWith(BASE) || ref.startsWith("https://ofto.space")) {
+      if (ref.startsWith(BASE) || ref.startsWith("https://extremespaceadventures.com")) {
         const u = new URL(ref);
         queue.push(u.pathname + u.search);
       }
