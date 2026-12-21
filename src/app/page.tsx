@@ -7,14 +7,16 @@ import { AltitudeLadder } from "@/components/AltitudeLadder";
 import { FlightCard } from "@/components/FlightCard";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { CtaBand } from "@/components/CtaBand";
+import { UtahFirst } from "@/components/UtahFirst";
+import { LaunchMapSection } from "@/components/LaunchMapSection";
 import { CrewAvatar } from "@/components/CrewAvatar";
 import { BoxIcon, CameraIcon, SensorIcon, ArrowRight } from "@/components/icons";
 import { CREW, FLIGHTS, FRIENDS, getFlight, getVideo, photo } from "@/lib/content";
-import { SITE } from "@/lib/site";
+import { SITE, UTAH_FIRST } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: "ofto space | Helium balloons to the edge of space" },
-  description: SITE.description,
+  description: `${SITE.description} ${UTAH_FIRST.claim}`,
   alternates: { canonical: "/" },
 };
 
@@ -77,7 +79,17 @@ export default function HomePage() {
             ofto space is a small crew of space enthusiasts sending helium balloons, cameras and homemade experiments
             more than 100,000 feet up. We have been at it since {SITE.founded}, and this is our logbook.
           </p>
-          <div className="mt-9 flex flex-wrap gap-3 animate-rise" style={{ animationDelay: "240ms" }}>
+          <p className="mt-7 animate-rise" style={{ animationDelay: "200ms" }}>
+            <Link
+              href={UTAH_FIRST.href}
+              className="inline-flex items-center gap-2.5 rounded-full border border-sun/50 bg-void/60 px-4 py-2 font-display text-sm font-semibold text-sun backdrop-blur-md transition-colors hover:border-sun hover:bg-sun/10 sm:text-base"
+            >
+              <span aria-hidden="true" className="h-2 w-2 shrink-0 rounded-full bg-sun shadow-[0_0_12px_3px_rgb(255_179_107/0.6)]" />
+              {UTAH_FIRST.short}
+              <ArrowRight className="h-4 w-4 shrink-0" />
+            </Link>
+          </p>
+          <div className="mt-6 flex flex-wrap gap-3 animate-rise" style={{ animationDelay: "240ms" }}>
             <Link href="/flights" className="btn btn-primary">
               Read the flight log <ArrowRight />
             </Link>
@@ -96,6 +108,8 @@ export default function HomePage() {
           </dl>
         </div>
       </section>
+
+      <UtahFirst variant="home" />
 
       <Section
         eyebrow="How it started"
@@ -157,6 +171,45 @@ export default function HomePage() {
       </Section>
 
       <Section
+        eyebrow="The science"
+        title={
+          <>
+            How does a balloon get <span className="serif-accent">that high?</span>
+          </>
+        }
+        lead="Helium, thinning air and a very stretchy balloon. We wrote down the physics, and what a launch day feels like."
+      >
+        <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.1fr]">
+          <figure className="order-2 lg:order-1">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line">
+              <Photo id="curve-rainbow-edge" fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
+            </div>
+            <figcaption className="mt-3 text-sm text-faint">{photo("curve-rainbow-edge").caption}</figcaption>
+          </figure>
+          <div className="order-1 lg:order-2">
+            <ul className="grid gap-3 text-muted">
+              {[
+                "Why a balloon only goes up, and why it bursts",
+                "Why the sky turns black and the horizon curves",
+                "How we track a payload and bring it home",
+                "What a launch day feels like, step by step",
+              ].map((t) => (
+                <li key={t} className="flex gap-3">
+                  <span aria-hidden="true" className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-teal" />
+                  {t}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-8">
+              <Link href="/science" className="btn btn-primary">
+                Read the science <ArrowRight />
+              </Link>
+            </p>
+          </div>
+        </div>
+      </Section>
+
+      <Section
         eyebrow="How high is that?"
         title={
           <>
@@ -187,6 +240,8 @@ export default function HomePage() {
           </Link>
         </p>
       </Section>
+
+      <LaunchMapSection />
 
       <Section
         eyebrow="From up there"

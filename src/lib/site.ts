@@ -23,8 +23,15 @@ export const SITE = {
   ],
 } as const;
 
+export const UTAH_FIRST = {
+  claim: "The first group in Utah to launch this kind of amateur high-altitude balloon flight.",
+  short: "The first group in Utah to launch this kind of balloon flight",
+  href: "/science#utah-first",
+} as const;
+
 export const NAV = [
   { href: "/flights", label: "Flights" },
+  { href: "/science", label: "The Science" },
   { href: "/gallery", label: "Gallery" },
   { href: "/videos", label: "Videos" },
   { href: "/crew", label: "Crew" },

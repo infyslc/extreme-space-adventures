@@ -15,6 +15,7 @@ const PAGES = [
   ["flight-pegasus-iii", "/flights/pegasus-iii"],
   ["flight-nasa-student-contest", "/flights/nasa-student-contest"],
   ["flight-photog-adventures", "/flights/photog-adventures-flight-uno"],
+  ["science", "/science"],
   ["gallery", "/gallery"],
   ["videos", "/videos"],
   ["crew", "/crew"],

@@ -1,0 +1,164 @@
+{
+  "note": "Launch sites in the owner's order. Launches without a real project name are 'Pegasus launch #N', numbered by known year. Altitudes are approximate. Coordinates are for the named town; where only a rough area is known the point is marked approximate.",
+  "sites": [
+    {
+      "id": "eureka",
+      "name": "Eureka, UT (southern end of Utah Lake)",
+      "lat": 39.9552,
+      "lon": -112.1213,
+      "approximate": false,
+      "summary": "Where it all started: our very first launch.",
+      "launches": [
+        {
+          "project": "Pegasus I, flight 1",
+          "year": "2009",
+          "altitude": "approx. 80,000 ft",
+          "landing": "Landed on top of a 10,000-foot mountain in Carbon County, near Price, Utah. As far as we know it is still up there.",
+          "flight": "pegasus-i",
+          "landingPoint": {
+            "label": "Landing area near Price, UT (approximate)",
+            "lat": 39.5994,
+            "lon": -110.8107
+          },
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "fort-collins",
+      "name": "Fort Collins, Colorado",
+      "lat": 40.5853,
+      "lon": -105.0844,
+      "approximate": false,
+      "summary": "A single launch, which came down about 64 miles to the east.",
+      "launches": [
+        {
+          "project": "Pegasus II",
+          "year": "Nov 2009",
+          "altitude": "approx. 108,000 ft",
+          "landing": "Landed 64 miles from the launch site, to the east. Recovered.",
+          "flight": "pegasus-ii",
+          "landingPoint": {
+            "label": "Landing area about 64 miles east (approximate)",
+            "lat": 40.5853,
+            "lon": -103.866
+          },
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "west-wendover",
+      "name": "West Wendover, NV (and a little west of it)",
+      "lat": 40.7391,
+      "lon": -114.0733,
+      "approximate": false,
+      "summary": "Three launches from West Wendover, on the Nevada and Utah border, and a little to the west of it.",
+      "launches": [
+        {
+          "project": "NASA contest test flight",
+          "year": "24 April 2010",
+          "altitude": "approx. 92,000 ft",
+          "landing": "Landed near Heber City, Utah.",
+          "flight": "nasa-student-contest",
+          "landingPoint": {
+            "label": "Landing area near Heber City, UT (approximate)",
+            "lat": 40.5069,
+            "lon": -111.4135
+          },
+          "order": 3
+        },
+        {
+          "project": "Photog flight uno",
+          "year": "22 October 2014",
+          "altitude": "approx. 82,000 ft",
+          "landing": "Landed in the Mud Flats west of the Great Salt Lake, 8 miles from the nearest road.",
+          "flight": "photog-adventures-flight-uno",
+          "order": 6
+        },
+        {
+          "project": "Night meteor launch",
+          "year": "2014",
+          "altitude": "approx. 75,000 ft",
+          "note": "A night launch to photograph meteors.",
+          "landing": "Landed near Tooele, Utah.",
+          "landingPoint": {
+            "label": "Landing area near Tooele, UT (approximate)",
+            "lat": 40.5308,
+            "lon": -112.2983
+          },
+          "order": 7
+        }
+      ]
+    },
+    {
+      "id": "phoenix",
+      "name": "Southwest of Phoenix, Arizona",
+      "lat": 33.3,
+      "lon": -112.4,
+      "approximate": true,
+      "radiusMiles": 30,
+      "summary": "One launch from the desert southwest of Phoenix, a flight for a photographer. It landed in the same area, within about a 30 mile radius.",
+      "launches": [
+        {
+          "project": "Spinning Sun",
+          "year": "2012",
+          "altitude": "approx. 78,000 ft",
+          "note": "A flight for a photographer who asked us to capture the Spinning Sun.",
+          "landing": "Landed in the middle of nowhere, in the same area, within about a 30 mile radius.",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "delta",
+      "name": "Delta, Utah",
+      "lat": 39.3522,
+      "lon": -112.5777,
+      "approximate": false,
+      "summary": "Three launches from Delta. The two most recent were flown together in 2026.",
+      "launches": [
+        {
+          "project": "Project Helios",
+          "year": "May 2012",
+          "altitude": "approx. 85,000 ft",
+          "note": "The partial solar eclipse, photographed from Delta.",
+          "landing": "Landed in the Sevier River basin, Utah.",
+          "landingPoint": {
+            "label": "Landing area in the Sevier River basin near Delta (approximate)",
+            "lat": 39.25,
+            "lon": -112.66
+          },
+          "order": 5
+        },
+        {
+          "project": "Pegasus launch #8",
+          "year": "2026",
+          "altitude": "approx. 106,000 ft",
+          "note": "Flown together with Pegasus launch #9.",
+          "landing": "Landed near Oak City, Utah.",
+          "landingPoint": {
+            "label": "Landing area near Oak City, UT (approximate)",
+            "lat": 39.3719,
+            "lon": -112.3358
+          },
+          "order": 8
+        },
+        {
+          "project": "Pegasus launch #9",
+          "year": "2026",
+          "altitude": "approx. 94,000 ft",
+          "note": "Flown together with Pegasus launch #8.",
+          "landing": "Landed on BLM land on a mountain of about 8,000 feet, northeast of Oak City.",
+          "landingPoint": {
+            "label": "Landing spot: BLM land on an ~8,000 ft mountain northeast of Oak City, UT",
+            "lat": 39.387643344004864,
+            "lon": -112.28906438762694,
+            "exact": true
+          },
+          "order": 9
+        }
+      ]
+    }
+  ]
+}
