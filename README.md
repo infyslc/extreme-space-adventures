@@ -4,7 +4,7 @@ The website for ofto space (formerly eXtreme Space Adventures, a.k.a. Team ESA):
 
 Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · content as JSON in the repo · deployed on Vercel.
 
-Pages: home, flight log with a page per flight, gallery (filters and lightbox), videos, crew, friends and thanks, about, contact ("say hello"), privacy, plus 404, error, loading and empty states.
+Pages: home, the science (/science), flight log with a page per flight, gallery (filters and lightbox), videos, crew, friends and thanks, about, contact ("say hello"), privacy, plus 404, error, loading and empty states.
 
 ## Quick start
 
