@@ -1,15 +1,29 @@
-import Image from "next/image";
+import { SITE } from "@/lib/site";
 
-export function Logo({ className = "h-12 w-auto", priority = false }: { className?: string; priority?: boolean }) {
+const LOGOS = {
+  wordmark: "/brand/extreme-space-adventures-wordmark-dark.svg",
+  full: "/brand/extreme-space-adventures-logo-dark.svg",
+} as const;
+
+export function Logo({
+  variant = "wordmark",
+  className = "h-9 w-auto sm:h-11",
+  priority = false,
+}: {
+  variant?: keyof typeof LOGOS;
+  className?: string;
+  priority?: boolean;
+}) {
   return (
-    <Image
-      src="/brand/ofto-space-logo-white.png"
-      alt="ofto space, fly with us"
-      width={2000}
-      height={848}
-      sizes="240px"
-      quality={90}
-      priority={priority}
+    // The logo is a static SVG with outlined text, so it needs no image optimisation.
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={LOGOS[variant]}
+      alt={SITE.name}
+      width={891}
+      height={132}
+      decoding="async"
+      fetchPriority={priority ? "high" : "auto"}
       className={className}
     />
   );

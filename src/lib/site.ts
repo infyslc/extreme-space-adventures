@@ -1,8 +1,9 @@
 export const SITE = {
-  name: "ofto space",
-  legalName: "Ofto Space",
-  formerName: "eXtreme Space Adventures",
-  tagline: "fly with us",
+  name: "Extreme Space Adventures",
+  legalName: "Extreme Space Adventures",
+  shortName: "Team ESA",
+  formerNames: ["Extreme Space Adventures"],
+  tagline: "Helium balloons into the stratosphere",
   description:
     "A small crew of space enthusiasts in Salt Lake City, Utah, sending helium balloons, cameras and homemade experiments to the edge of space since 2009.",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://extremespaceadventures.com").replace(/\/$/, ""),

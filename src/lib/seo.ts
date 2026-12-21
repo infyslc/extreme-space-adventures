@@ -13,7 +13,7 @@ export function pageMetadata({
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { title: `${title} | ofto space`, description, url: path, type: "website" },
-    twitter: { title: `${title} | ofto space`, description, card: "summary_large_image" },
+    openGraph: { title: `${title} | Extreme Space Adventures`, description, url: path, type: "website" },
+    twitter: { title: `${title} | Extreme Space Adventures`, description, card: "summary_large_image" },
   };
 }

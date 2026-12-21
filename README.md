@@ -1,6 +1,6 @@
-# ofto space
+# Extreme Space Adventures
 
-The website for ofto space (formerly eXtreme Space Adventures, a.k.a. Team ESA): a hobby project by a few friends in Salt Lake City, Utah who send helium balloons, cameras and homemade experiments into the stratosphere. Flying since 2009.
+The website for Extreme Space Adventures (a.k.a. Team ESA, and for a while ofto space): a hobby project by a few friends in Salt Lake City, Utah who send helium balloons, cameras and homemade experiments into the stratosphere. Flying since 2009.
 
 Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · content as JSON in the repo · deployed on Vercel.
 
@@ -38,7 +38,7 @@ All are optional. The site builds and runs without any of them.
 | `NEXT_PUBLIC_SITE_URL` | Canonical origin for metadata, sitemap, Open Graph. Defaults to `https://extremespaceadventures.com`. |
 | `RESEND_API_KEY` | Enables delivery of the contact form through [Resend](https://resend.com). Without it the form shows an "email us directly" panel with the message pre-filled in a `mailto:` link, so nothing is lost. |
 | `CONTACT_TO_EMAIL` | Where messages go. Defaults to `info@extremespaceadventures.com`. |
-| `CONTACT_FROM_EMAIL` | Sender, for example `ofto space <hello@extremespaceadventures.com>`. Must be on a domain verified in Resend. Defaults to Resend's `onboarding@resend.dev`, which only delivers to the Resend account owner, so use it for testing only. |
+| `CONTACT_FROM_EMAIL` | Sender, for example `Extreme Space Adventures <hello@extremespaceadventures.com>`. Must be on a domain verified in Resend. Defaults to Resend's `onboarding@resend.dev`, which only delivers to the Resend account owner, so use it for testing only. |
 | `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` | Optional [Cloudflare Turnstile](https://www.cloudflare.com/products/turnstile/). Set both or neither. |
 
 Contact form spam protection that is always on: a hidden honeypot field, a minimum fill time of 3 seconds, a same-origin check, a rate limit (5 messages per 15 minutes per IP, per server instance), and rejection of messages with more than two links. The rate limit is in memory, so Turnstile is the stronger option if spam appears.

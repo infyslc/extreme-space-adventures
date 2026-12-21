@@ -9,7 +9,7 @@ import { SITE } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "The crew",
   description:
-    "Meet the ofto space crew: a pilot, an astronomer, a ham radio operator, a software architect and an administrator, all friends who love near-space ballooning.",
+    "Meet the Extreme Space Adventures crew: a pilot, an astronomer, a ham radio operator, a software architect and an administrator, all friends who love near-space ballooning.",
   path: "/crew",
 });
 
@@ -23,7 +23,7 @@ export default function CrewPage() {
             The people behind <span className="serif-accent">the balloon.</span>
           </>
         }
-        lead={`We take pride in being a talented bunch who lead with innovation, engineering, security and flight planning. The group has been flying as ${SITE.formerName} since ${SITE.founded}, when our co-founders started it.`}
+        lead={`We take pride in being a talented bunch who lead with innovation, engineering, security and flight planning. The group has been flying since ${SITE.founded}, when our co-founders started it.`}
         trail={[{ name: "Crew", href: "/crew" }]}
         cover="launch-balloon-suv"
         seed={6}

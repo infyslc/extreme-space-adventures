@@ -20,7 +20,7 @@ export default function GlobalError({ reset }: { error: Error & { digest?: strin
         <div>
           <h1 style={{ fontSize: "2.5rem", margin: "0 0 1rem" }}>The payload went quiet.</h1>
           <p style={{ color: "#aebbd2", maxWidth: "32rem", margin: "0 auto 2rem", lineHeight: 1.6 }}>
-            Something went badly wrong while loading ofto space. Please try again.
+            Something went badly wrong while loading Extreme Space Adventures. Please try again.
           </p>
           <button
             type="button"

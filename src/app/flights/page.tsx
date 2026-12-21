@@ -11,7 +11,7 @@ import { absoluteUrl } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Flight log",
   description:
-    "The ofto space flight log: the Pegasus balloon flights, a NASA student contest, an artist's spinning camera and a Milky Way mission, with photos, maps and videos.",
+    "The Extreme Space Adventures flight log: the Pegasus balloon flights, a NASA student contest, an artist's spinning camera and a Milky Way mission, with photos, maps and videos.",
   path: "/flights",
 });
 
@@ -52,7 +52,7 @@ export default function FlightsPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "ofto space flight log",
+          name: "Extreme Space Adventures flight log",
           url: absoluteUrl("/flights"),
           mainEntity: {
             "@type": "ItemList",

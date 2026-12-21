@@ -75,6 +75,4 @@ for (const p of sourceList) {
 fs.writeFileSync(path.join(root, "src/content/photos.generated.json"), JSON.stringify(out, null, 1));
 fs.writeFileSync(path.join(root, "src/content/og-covers.json"), JSON.stringify(ogCovers, null, 1));
 
-const logo = files.find((x) => x.includes("fto_space-logo-white"));
-fs.copyFileSync(path.join(SRC, logo), path.join(root, "public/brand/ofto-space-logo-white.png"));
 console.log("photos:", Object.keys(out).length);

@@ -46,7 +46,7 @@ export function SiteHeader() {
       }`}
     >
       <div className="container-page flex h-[4.5rem] items-center justify-between gap-6">
-        <Link href="/" aria-label="ofto space, home" className="shrink-0 rounded-md" onClick={() => setOpen(false)}>
+        <Link href="/" aria-label="Extreme Space Adventures, home" className="shrink-0 rounded-md" onClick={() => setOpen(false)}>
           <Logo priority />
         </Link>
 

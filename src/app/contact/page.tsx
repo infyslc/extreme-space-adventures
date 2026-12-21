@@ -7,7 +7,7 @@ import { SITE } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Say hello",
   description:
-    "Get in touch with the ofto space crew in Salt Lake City, Utah. Questions about a flight, a photo or a balloon of your own are all welcome.",
+    "Get in touch with the Extreme Space Adventures crew in Salt Lake City, Utah. Questions about a flight, a photo or a balloon of your own are all welcome.",
   path: "/contact",
 });
 
