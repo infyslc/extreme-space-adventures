@@ -97,10 +97,13 @@
       "launches": [
         {
           "project": "Project Helios",
-          "note": "We photographed the partial solar eclipse."
+          "year": "May 2012",
+          "note": "The partial solar eclipse, photographed from Delta."
         },
         {
-          "project": "Pegasus launch #8"
+          "project": "Pegasus launch #8",
+          "year": "2026",
+          "note": "The most recent Delta launch."
         }
       ]
     }
