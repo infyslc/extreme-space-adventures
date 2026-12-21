@@ -13,8 +13,16 @@ async function dataUrl(key: CoverKey) {
   return `data:image/jpeg;base64,${buf.toString("base64")}`;
 }
 
+const WORDMARK_HEIGHT = 64;
+const WORDMARK_RATIO = 890.99 / 132;
+
+async function wordmarkUrl() {
+  const buf = await readFile(join(process.cwd(), "public", "brand", "og-wordmark.png"));
+  return `data:image/png;base64,${buf.toString("base64")}`;
+}
+
 export async function renderOg({ title, kicker, cover }: { title: string; kicker: string; cover: CoverKey }) {
-  const bg = await dataUrl(cover);
+  const [bg, wordmark] = await Promise.all([dataUrl(cover), wordmarkUrl()]);
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", position: "relative", background: "#03050b", fontFamily: "sans-serif" }}>
@@ -34,11 +42,9 @@ export async function renderOg({ title, kicker, cover }: { title: string; kicker
             {title}
           </div>
           <div style={{ display: "flex", alignItems: "center", marginTop: 28, fontSize: 30, color: "#aebbd2" }}>
-            <svg width="30" height="46" viewBox="0 0 64 96" fill="none" stroke="#5fd4c8" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M32 4C16 4 6 17 6 31c0 15 12 28 22 36l-3 6h14l-3-6c10-8 22-21 22-36C58 17 48 4 32 4Z" />
-              <path d="M28 73h8M32 73c-3 6 3 9 0 14s2 6 1 8" />
-            </svg>
-            <span style={{ marginLeft: 16 }}>ofto space · extremespaceadventures.com</span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={wordmark} alt="" width={Math.round(WORDMARK_HEIGHT * WORDMARK_RATIO)} height={WORDMARK_HEIGHT} />
+            <span style={{ marginLeft: 28, fontSize: 26 }}>extremespaceadventures.com</span>
           </div>
         </div>
       </div>

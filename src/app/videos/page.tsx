@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Videos",
   description:
-    "Launch footage, a test flight with a dozen eggs, and the view from a balloon at 108,000 feet: videos from the ofto space crew.",
+    "Launch footage, a test flight with a dozen eggs, and the view from a balloon at 108,000 feet: videos from the Extreme Space Adventures crew.",
   path: "/videos",
 });
 

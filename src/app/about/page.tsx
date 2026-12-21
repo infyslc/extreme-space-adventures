@@ -11,7 +11,7 @@ import { SITE } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "About",
   description:
-    "ofto space is a hobby project run by space enthusiasts in Salt Lake City, Utah: helium balloons, cameras, sensors and experiments flown into the stratosphere since 2009.",
+    "Extreme Space Adventures is a hobby project run by space enthusiasts in Salt Lake City, Utah: helium balloons, cameras, sensors and experiments flown into the stratosphere since 2009.",
   path: "/about",
 });
 
@@ -43,7 +43,7 @@ export default function AboutPage() {
             A small crew, <span className="serif-accent">a lot of helium.</span>
           </>
         }
-        lead="ofto space is a hobby project run by a handful of friends in Salt Lake City who love space and refuse to wait for a rocket."
+        lead="Extreme Space Adventures is a hobby project run by a handful of friends in Salt Lake City who love space and refuse to wait for a rocket."
         trail={[{ name: "About", href: "/about" }]}
         cover="balloon-fill-desert-wide"
         seed={12}
@@ -93,7 +93,7 @@ export default function AboutPage() {
               &ldquo;If you aim to work hard then sky is the limit, but if you aim to work smart, sky is no longer the
               limit.&rdquo;
             </p>
-            <footer className="mt-5 font-mono text-xs uppercase tracking-[0.16em] text-teal">Team ofto</footer>
+            <footer className="mt-5 font-mono text-xs uppercase tracking-[0.16em] text-teal">Team ESA</footer>
           </blockquote>
         </div>
       </Section>
@@ -166,12 +166,12 @@ export default function AboutPage() {
         <AltitudeLadder />
       </Section>
 
-      <Section tone="panel" eyebrow="Our name" title="ofto space, formerly eXtreme Space Adventures.">
+      <Section tone="panel" eyebrow="Our name" title="Extreme Space Adventures, a.k.a. Team ESA.">
         <div className="prose-space max-w-2xl">
           <p>
-            The crew began flying as eXtreme Space Adventures (Team ESA) in {SITE.founded}. Today we go by ofto space,
-            but you will still spot the old name, and its Facebook and Instagram pages, in some of our videos and
-            profiles. It is the same group of friends.
+            The crew began flying as Extreme Space Adventures (Team ESA) in {SITE.founded}. For a few years we also
+            went by ofto space, so you may still spot that name in some of our videos and profiles, along with our
+            Facebook and Instagram pages. It is the same group of friends.
           </p>
           <p>
             You can read the whole story in the <Link href="/flights">flight log</Link>, meet <Link href="/crew">the crew</Link>, or see{" "}

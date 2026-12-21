@@ -1,6 +1,6 @@
 import { renderOg } from "@/lib/og";
 
-export const alt = "The science of a high-altitude balloon flight, from ofto space";
+export const alt = "The science of a high-altitude balloon flight, from Extreme Space Adventures";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

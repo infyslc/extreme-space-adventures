@@ -28,8 +28,8 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "ofto space | Helium balloons into the stratosphere",
-    template: "%s | ofto space",
+    default: `${SITE.name} | ${SITE.tagline}`,
+    template: `%s | ${SITE.name}`,
   },
   description: SITE.description,
   applicationName: SITE.name,
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     locale: "en_US",
     url: "/",
-    title: "ofto space | Helium balloons into the stratosphere",
+    title: `${SITE.name} | ${SITE.tagline}`,
     description: SITE.description,
   },
   twitter: { card: "summary_large_image" },
@@ -63,7 +63,7 @@ const orgLd = {
       "@type": "Organization",
       "@id": absoluteUrl("/#organization"),
       name: SITE.legalName,
-      alternateName: [SITE.name, SITE.formerName],
+      alternateName: [SITE.shortName, ...SITE.formerNames],
       url: absoluteUrl("/"),
       logo: absoluteUrl("/brand/logo-512.png"),
       description: SITE.description,

@@ -6,7 +6,7 @@ import { SITE } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Privacy",
   description:
-    "How ofto space handles your data: no accounts, no ad trackers, cookieless analytics, a contact form that emails the crew, and YouTube videos that load only when you press play.",
+    "How Extreme Space Adventures handles your data: no accounts, no ad trackers, cookieless analytics, a contact form that emails the crew, and YouTube videos that load only when you press play.",
   path: "/privacy",
 });
 
@@ -83,7 +83,7 @@ export default function PrivacyPage() {
             ))}
           </div>
           <p className="mt-14 border-t border-line pt-6 text-sm text-faint">
-            ofto space, {SITE.location}. Contact: <a href={`mailto:${SITE.email}`} className="text-teal underline underline-offset-4 hover:text-white">{SITE.email}</a>
+            Extreme Space Adventures, {SITE.location}. Contact: <a href={`mailto:${SITE.email}`} className="text-teal underline underline-offset-4 hover:text-white">{SITE.email}</a>
           </p>
         </div>
       </Section>

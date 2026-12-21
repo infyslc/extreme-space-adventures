@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Friends and thanks",
   description:
-    "The friends, partners and collaborators who helped ofto space get balloons off the ground, including Photog Adventures, High Altitude Science, Byonics and Vinewave.",
+    "The friends, partners and collaborators who helped Extreme Space Adventures get balloons off the ground, including Photog Adventures, High Altitude Science, Byonics and Vinewave.",
   path: "/friends",
 });
 

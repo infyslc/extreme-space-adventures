@@ -11,7 +11,7 @@ import { absoluteUrl } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Gallery",
   description:
-    "Photos from the ofto space balloon flights: the curve of the Earth from the stratosphere, launch days, and the crew at the touchdown point.",
+    "Photos from the Extreme Space Adventures balloon flights: the curve of the Earth from the stratosphere, launch days, and the crew at the touchdown point.",
   path: "/gallery",
 });
 
@@ -51,7 +51,7 @@ export default function GalleryPage() {
           <GalleryClient items={items} />
         )}
         <p className="mt-12 max-w-2xl text-sm text-faint">
-          All photographs are copyrighted to ofto space. Captions describe what you can see; the flight each photo came
+          All photographs are copyrighted to Extreme Space Adventures. Captions describe what you can see; the flight each photo came
           from is linked where we know it.
         </p>
       </Section>
@@ -60,15 +60,15 @@ export default function GalleryPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "ImageGallery",
-          name: "ofto space photo gallery",
+          name: "Extreme Space Adventures photo gallery",
           url: absoluteUrl("/gallery"),
           image: GALLERY_PHOTOS.slice(0, 12).map((p) => ({
             "@type": "ImageObject",
             contentUrl: absoluteUrl(p.src),
             caption: p.caption,
             description: p.alt,
-            creditText: "ofto space",
-            copyrightNotice: "Copyright ofto space",
+            creditText: "Extreme Space Adventures",
+            copyrightNotice: "Copyright Extreme Space Adventures",
           })),
         }}
       />

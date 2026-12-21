@@ -1,6 +1,6 @@
 import { renderOg } from "@/lib/og";
 
-export const alt = "Say hello to ofto space";
+export const alt = "Say hello to Extreme Space Adventures";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

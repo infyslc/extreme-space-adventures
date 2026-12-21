@@ -7,10 +7,10 @@ export function SiteFooter() {
     <footer className="relative border-t border-line/70 bg-ink">
       <div className="container-page grid gap-12 py-16 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <Logo className="h-16 w-auto" />
+          <Logo variant="full" className="h-auto w-full max-w-[24rem]" />
           <p className="mt-5 max-w-sm text-[0.975rem] text-muted">
             A hobby project from a few friends in {SITE.location} who love space, helium balloons and cheap, clever
-            engineering. Flying since {SITE.founded}. Formerly {SITE.formerName}.
+            engineering. Flying since {SITE.founded}, also known as {SITE.shortName}.
           </p>
         </div>
 

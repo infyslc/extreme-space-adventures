@@ -3,7 +3,7 @@ import { FLIGHTS, flightLogNumber, getFlight } from "@/lib/content";
 import { renderOg } from "@/lib/og";
 import covers from "@/content/og-covers.json";
 
-export const alt = "A flight from the ofto space log";
+export const alt = "A flight from the Extreme Space Adventures log";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
