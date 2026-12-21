@@ -66,7 +66,7 @@ export function AltitudeLadder() {
       </div>
       <figcaption className="mt-4 text-sm text-faint">
         Scale is linear. Reference altitudes are approximate; Pegasus II is from our own flight log. A balloon never quite
-        reaches the Kármán line, so we call this the edge of space, or near space.
+        reaches the Kármán line, so we call this the edge of space, or near space. The stratosphere starts well below it, at around 33,000 to 50,000 feet depending on latitude and season, so a flight to 80,000 feet or more is well inside it.
       </figcaption>
     </figure>
   );

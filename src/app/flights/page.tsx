@@ -11,7 +11,7 @@ import { absoluteUrl } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Flight log",
   description:
-    "The ofto space flight log: the Pegasus balloon flights, a NASA student contest, an artist's spinning camera and a Milky Way mission, with photos, maps and videos.",
+    "The ofto space flight log, from the first launch in 2009 into the stratosphere and beyond: the Pegasus balloon flights, a NASA student contest, an artist's spinning camera and a Milky Way mission, with photos, maps and videos.",
   path: "/flights",
 });
 
@@ -25,7 +25,7 @@ export default function FlightsPage() {
             Every launch, <span className="serif-accent">written down.</span>
           </>
         }
-        lead="Since 2009 we have been sending helium balloons to the edge of space. This is the logbook: what we flew, where it went, and what came back."
+        lead="Since 2009 we have been sending helium balloons into the stratosphere and to the edge of space. This is the logbook: what we flew, where it went, and what came back."
         trail={[{ name: "Flights", href: "/flights" }]}
         cover="curve-deck-of-cloud"
         seed={5}

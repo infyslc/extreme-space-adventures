@@ -4,7 +4,7 @@ export const SITE = {
   formerName: "eXtreme Space Adventures",
   tagline: "fly with us",
   description:
-    "A small crew of space enthusiasts in Salt Lake City, Utah, sending helium balloons, cameras and homemade experiments to the edge of space since 2009.",
+    "A small crew of space enthusiasts in Salt Lake City, Utah, sending helium balloons, cameras and homemade experiments into the stratosphere and to the edge of space since 2009.",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://extremespaceadventures.com").replace(/\/$/, ""),
   email: "info@extremespaceadventures.com",
   location: "Salt Lake City, Utah",

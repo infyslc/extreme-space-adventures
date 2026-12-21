@@ -11,7 +11,7 @@ import { absoluteUrl } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Gallery",
   description:
-    "Photos from the ofto space balloon flights: the curve of the Earth from the edge of space, launch days, and the crew at the touchdown point.",
+    "Photos from the ofto space balloon flights: the curve of the Earth from the stratosphere and the edge of space, launch days, and the crew at the touchdown point.",
   path: "/gallery",
 });
 

@@ -13,8 +13,8 @@ import { pageMetadata } from "@/lib/seo";
 import { UTAH_FIRST, absoluteUrl } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "The Science",
-  description: `${UTAH_FIRST.claim} How an amateur helium balloon climbs to near space, what happens when it bursts, and how we track it, find it and bring it home.`,
+  title: "The Science: Into the Stratosphere",
+  description: `${UTAH_FIRST.claim} How an amateur helium balloon climbs into the stratosphere and to near space, what happens when it bursts, and how we track it, find it and bring it home.`,
   path: "/science",
 });
 
@@ -30,7 +30,7 @@ export default function SciencePage() {
             How a balloon gets to <span className="serif-accent">the edge of space.</span>
           </>
         }
-        lead="No rocket, no engine, no steering: just helium, thinning air and a lot of patience. Here is the physics of a high-altitude balloon flight, and what a day of flying one feels like."
+        lead="Into the stratosphere with no rocket, no engine and no steering: just helium, thinning air and a lot of patience. Here is the physics of a high-altitude balloon flight, and what a day of flying one feels like."
         trail={[{ name: "The Science", href: "/science" }]}
         cover="curve-bright-clouds"
         seed={14}
@@ -183,7 +183,7 @@ export default function SciencePage() {
             "@context": "https://schema.org",
             "@type": "Article",
             headline: "How a balloon gets to the edge of space",
-            description: `${UTAH_FIRST.claim} How an amateur helium balloon climbs to near space, bursts, and is tracked and recovered.`,
+            description: `${UTAH_FIRST.claim} How an amateur helium balloon climbs into the stratosphere, bursts, and is tracked and recovered.`,
             url: absoluteUrl("/science"),
             image: absoluteUrl("/science/opengraph-image"),
             inLanguage: "en-US",
