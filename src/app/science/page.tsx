@@ -87,7 +87,7 @@ export default function SciencePage() {
                 <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line">
                   <Photo id={s.photo} fill sizes="(min-width: 768px) 45vw, 100vw" className="object-cover" />
                 </div>
-                <figcaption className="mt-3 text-sm text-faint">{photo(s.photo).caption}</figcaption>
+                <figcaption className="mt-3 text-sm text-faint">{"caption" in s && s.caption ? s.caption : photo(s.photo).caption}</figcaption>
               </figure>
             </li>
           ))}
@@ -130,9 +130,11 @@ export default function SciencePage() {
               measure it. Their submission was picked as one of the final four across US schools.
             </p>
             <p>
-              Then comes getting it all back. We have tracked payloads with a mobile phone and a SPOT messenger, and our
-              licensed ham radio operator looks after flight communications and navigation. Even so, the very first
-              Pegasus payload landed on a 10,000-foot mountain and as far as we know is still there.
+              Then comes getting it all back. Every payload comes down under a parachute, and we predict the flight
+              path before launch. Flights mostly follow it, though never with a guarantee. We have tracked payloads with
+              a mobile phone and a SPOT messenger, and our licensed ham radio operator looks after flight communications
+              and navigation. Even so, the very first Pegasus payload landed on a 10,000-foot mountain and as far as we
+              know is still there.
             </p>
             <p>
               <Link href="/flights" className="inline-flex items-center gap-2 font-display font-semibold !no-underline">

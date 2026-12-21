@@ -1,0 +1,84 @@
+{
+  "note": "Launch sites in the owner's order. Only details that are in the flight log or given by the owner are filled in. Coordinates are for the named town; where the owner gave only a rough area the point is marked approximate.",
+  "sites": [
+    {
+      "id": "eureka",
+      "name": "Eureka, Utah",
+      "lat": 39.9552,
+      "lon": -112.1213,
+      "approximate": false,
+      "summary": "Where it all started: our very first launch.",
+      "launches": [
+        {
+          "project": "Pegasus I, flight 1",
+          "year": "2009",
+          "landing": "Landed on top of a 10,000-foot mountain in Carbon County, near Price, Utah. As far as we know it is still up there.",
+          "flight": "pegasus-i"
+        }
+      ],
+      "landing": { "label": "Landing area near Price, Utah (approximate)", "lat": 39.5994, "lon": -110.8107 }
+    },
+    {
+      "id": "fort-collins",
+      "name": "Fort Collins, Colorado",
+      "lat": 40.5853,
+      "lon": -105.0844,
+      "approximate": false,
+      "summary": "A single launch, which came down about 64 miles to the east.",
+      "launches": [
+        {
+          "project": "Pegasus II",
+          "year": "Nov 2009",
+          "altitude": "108,000 ft",
+          "landing": "Landed 64 miles from the launch site, to the east. Recovered.",
+          "flight": "pegasus-ii"
+        }
+      ],
+      "landing": { "label": "Landing area about 64 miles east (approximate)", "lat": 40.5853, "lon": -103.866 }
+    },
+    {
+      "id": "west-wendover",
+      "name": "West Wendover, Nevada",
+      "lat": 40.7391,
+      "lon": -114.0733,
+      "approximate": false,
+      "summary": "Three launches from West Wendover, on the Nevada and Utah border, and a little to the west of it.",
+      "launches": [
+        {
+          "project": "Photog Adventures: flight uno",
+          "year": "22 October, year to be confirmed",
+          "landing": "Landed in the Mud Flats west of the Great Salt Lake, 8 miles from the nearest road.",
+          "flight": "photog-adventures-flight-uno",
+          "tentative": true
+        },
+        {
+          "project": "NASA student contest, test flight",
+          "year": "24 April 2010",
+          "landing": "The tracking map shows the path running east from west of the Great Salt Lake toward the Wasatch Front.",
+          "flight": "nasa-student-contest",
+          "tentative": true
+        }
+      ]
+    },
+    {
+      "id": "phoenix",
+      "name": "Southwest of Phoenix, Arizona",
+      "lat": 33.3,
+      "lon": -112.4,
+      "approximate": true,
+      "radiusMiles": 30,
+      "summary": "One launch from the desert southwest of Phoenix. It landed in the same area, within about a 30 mile radius.",
+      "launches": []
+    },
+    {
+      "id": "delta",
+      "name": "Delta, Utah",
+      "lat": 39.3522,
+      "lon": -112.5777,
+      "approximate": false,
+      "summary": "A couple of launches from Delta. The most recent was this year, 2026, also from Delta.",
+      "launches": [{ "note": "Most recent launch", "year": "2026" }]
+    }
+  ],
+  "unplaced": "Some of our older flights are not on the map yet because the records from those days are patchy: the other three Pegasus I flights and Pegasus III."
+}

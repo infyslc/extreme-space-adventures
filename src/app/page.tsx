@@ -8,6 +8,7 @@ import { FlightCard } from "@/components/FlightCard";
 import { YouTubeFacade } from "@/components/YouTubeFacade";
 import { CtaBand } from "@/components/CtaBand";
 import { UtahFirst } from "@/components/UtahFirst";
+import { LaunchMapSection } from "@/components/LaunchMapSection";
 import { CrewAvatar } from "@/components/CrewAvatar";
 import { BoxIcon, CameraIcon, SensorIcon, ArrowRight } from "@/components/icons";
 import { CREW, FLIGHTS, FRIENDS, getFlight, getVideo, photo } from "@/lib/content";
@@ -239,6 +240,8 @@ export default function HomePage() {
           </Link>
         </p>
       </Section>
+
+      <LaunchMapSection />
 
       <Section
         eyebrow="From up there"

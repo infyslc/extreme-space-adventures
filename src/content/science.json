@@ -8,7 +8,7 @@
     {
       "icon": "gauge",
       "title": "The air runs out, so the balloon grows",
-      "text": "Air pressure drops steadily as you climb, so the helium inside pushes outward harder and the balloon stretches. That is why we launch it only partly filled (the photo of the balloon at about 70 percent is the real thing). Eventually the skin can stretch no further and it bursts. We call that the burst altitude, and aiming for a particular one is half the fun."
+      "text": "Air pressure drops steadily as you climb, so the helium inside pushes outward harder and the balloon stretches. We fill it with enough helium to lift the balloon, a parachute and the payload and carry them up. As the air thins the balloon keeps growing until the skin can stretch no further and it bursts. That is the burst altitude, and Pegasus I was all about choosing one (100,000 feet) and hitting it cheaply and consistently."
     },
     {
       "icon": "snow",
@@ -23,38 +23,39 @@
     {
       "icon": "wind",
       "title": "Where it lands is up to the wind",
-      "text": "The balloon cannot steer, so it goes wherever the winds at different heights carry it. Pegasus II finished 64 miles from where it launched. Photog Adventures' cameras landed eight miles from the nearest road. After the burst, the payload falls quickly through thin air and slows as the air thickens on the way down."
+      "text": "The balloon cannot steer, so it goes wherever the winds at different heights carry it. That is why we work out a predicted flight path before launch, and flights mostly follow it, though the wind has the final say. Pegasus II finished 64 miles from where it launched. Photog Adventures' cameras landed eight miles from the nearest road. After the burst, the parachute opens up and the payload falls quickly through thin air, then slows as the air thickens on the way down."
     }
   ],
   "steps": [
     {
-      "title": "Get the payload ready",
-      "you": "You decide what rides: a camera, a sensor, or a small experiment in a box.",
-      "text": "Cameras are set to take pictures at intervals, because no one is up there to press a button. We keep payloads light and well packed, and we have written our old rules of thumb on the About page. No liquids, chemicals, firearms or weapons.",
+      "title": "Plan the flight and ready the payload",
+      "you": "You decide what rides: a camera, a sensor, or a small experiment in a box. We work out a predicted flight path.",
+      "text": "Cameras are set to take pictures at intervals, because no one is up there to press a button. We keep payloads light and well packed (our old rules of thumb are on the About page), and every payload gets a parachute. No liquids, chemicals, firearms or weapons. The predicted path tells us roughly where the balloon should go and where to be waiting.",
       "photo": "payload-box-on-blanket"
     },
     {
       "title": "Fill the balloon in a field",
       "you": "You help hold the balloon while it grows, and it is bigger than you expect.",
-      "text": "We pick open ground, lay out the balloon and fill it with helium to only part of its size. Then the payload is tied on and everything is checked once more.",
-      "photo": "balloon-70-percent"
+      "text": "We pick open ground, lay out the balloon and fill it with enough helium to lift the balloon, the parachute and the payload. Then the payload is tied on and everything is checked once more.",
+      "photo": "balloon-70-percent",
+      "caption": "Still filling: the balloon at about 70 percent."
     },
     {
       "title": "Let go",
       "you": "You count down and let it go. Then it is just a dot, and then it is gone.",
-      "text": "The balloon climbs on its own. From the ground you mostly stand around, watch the sky and wait for the first position report.",
+      "text": "The balloon climbs on its own. From the ground you mostly stand around, watch the sky and wait for the first position report. So far it should be following the predicted path.",
       "photo": "launch-balloon-suv"
     },
     {
       "title": "Climb, burst, fall",
       "you": "You wait. This is the quiet and nervous part.",
-      "text": "The balloon stretches as the air thins, passes the altitude of airliners, and eventually bursts. The payload then falls, fast at first through the thin air and more slowly as the air thickens, and lands somewhere downwind.",
+      "text": "The balloon stretches as the air thins, passes the altitude of airliners, and eventually bursts. The parachute then slows the payload as it falls: quick at first through the thin air, then more gently as the air thickens. It lands somewhere downwind.",
       "photo": "curve-black-sky"
     },
     {
       "title": "Track it and drive out to get it",
       "you": "You climb in the car and follow the dot on a screen.",
-      "text": "We have tracked payloads with a mobile phone and a SPOT messenger, and our licensed ham radio operator looks after flight communications and navigation. Then it is a drive, maybe a hike, and a lot of tall grass.",
+      "text": "Flights mostly follow the predicted path, so we know roughly where to head. It is not a guarantee, so we track the payload as it goes: we have used a mobile phone and a SPOT messenger, and our licensed ham radio operator looks after flight communications and navigation. Then it is a drive, maybe a hike, and a lot of tall grass.",
       "photo": "touchdown-point"
     },
     {
@@ -75,15 +76,19 @@
     },
     {
       "q": "Why does the balloon burst?",
-      "a": "The air gets thinner as the balloon climbs, so the helium inside expands and the balloon grows. At some height it cannot stretch any further and it bursts. Launching with the balloon only partly filled leaves room for that growth."
+      "a": "The air gets thinner as the balloon climbs, so the helium inside expands and the balloon grows. We fill it with enough helium to lift the payload and parachute and climb. At some height the balloon cannot stretch any further and it bursts, and the parachute brings the payload back down."
+    },
+    {
+      "q": "Do you know where it will land?",
+      "a": "Roughly. Before each launch we predict the flight path from the winds, and flights mostly follow that plan. The wind can change things, so the prediction is a guide and not a promise, and we are always ready to chase."
     },
     {
       "q": "How do you find the payload?",
-      "a": "With a mobile phone, a SPOT messenger and our licensed ham radio operator, who looks after flight communications and navigation. It does not always work: the very first Pegasus payload landed on top of a 10,000-foot mountain and as far as we know is still there, and one set of GoPros went missing for 15 days before it was found."
+      "a": "We predict the flight path before launch, and flights mostly follow it, so we know roughly where to go. Then we track the payload with a mobile phone and a SPOT messenger, and our licensed ham radio operator looks after flight communications and navigation. None of it is a guarantee: the very first Pegasus payload landed on top of a 10,000-foot mountain and as far as we know is still there, and one set of GoPros went missing for 15 days before it was found."
     },
     {
       "q": "Does a camera survive the trip?",
-      "a": "Usually, if it is packed well. Before flying anything precious on Pegasus I we flew a dozen eggs as a landing test. Five broke and seven stayed intact, and we called that a success. Stable, secure mounting matters as much as padding."
+      "a": "Usually, if it is packed well. Every payload comes down under a parachute, and before flying anything precious on Pegasus I we flew a dozen eggs as a landing test. Five broke and seven stayed intact, and we called that a success. Stable, secure mounting matters as much as padding."
     },
     {
       "q": "Can anything go up?",
