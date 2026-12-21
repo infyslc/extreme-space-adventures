@@ -9,7 +9,7 @@ import { SITE } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "The crew",
   description:
-    "Meet the ofto space crew: a pilot, an astronomer, a ham radio operator, a software engineer and a team lead, all friends who love near-space ballooning.",
+    "Meet the ofto space crew: a pilot, an astronomer, a ham radio operator, a software architect and an administrator, all friends who love near-space ballooning.",
   path: "/crew",
 });
 
@@ -29,9 +29,9 @@ export default function CrewPage() {
         seed={6}
       />
       <Section>
-        <ul className="grid gap-6 md:grid-cols-2">
+        <ul className="grid gap-6 lg:grid-cols-3">
           {CREW.map((m) => (
-            <li key={m.id} className="panel flex flex-col gap-6 p-7 sm:flex-row sm:items-start md:p-8">
+            <li key={m.id} className="panel flex flex-col gap-6 p-7 sm:flex-row sm:items-start md:p-8 lg:flex-col">
               <CrewAvatar name={m.name} photo={m.photo} size="lg" />
               <div>
                 <p className="eyebrow mb-2">{m.role}</p>
