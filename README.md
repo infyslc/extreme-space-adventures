@@ -66,7 +66,7 @@ Low-resolution originals, which the design works around (shown near natural size
 | `nasa-team-daedalus-box` | 384 x 512 |
 | `nasa-voltage-logger-schematic` | 407 x 315 |
 | `nasa-chart-horizontal`, `nasa-chart-vertical` | 1021 x 463 |
-| `crew-sonali`, `crew-mihir`, `crew-joy` | about 200 x 200 (shown only as small avatars) |
+| `crew-sonali`, `crew-mihir` | about 200 x 200 (shown only as small avatars) |
 
 Better originals of any of these would improve the NASA contest page and the crew page.
 
