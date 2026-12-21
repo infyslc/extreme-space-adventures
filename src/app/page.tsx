@@ -77,7 +77,7 @@ export default function HomePage() {
           </h1>
           <p className="lead mt-6 [text-shadow:0_1px_14px_rgb(3_5_11/0.85)] animate-rise !text-text/85 md:text-xl" style={{ animationDelay: "160ms" }}>
             ofto space is a small crew of space enthusiasts sending helium balloons, cameras and homemade experiments
-            roughly 75,000 to 108,000 feet up. We have been at it since {SITE.founded}, and this is our logbook.
+            more than 100,000 feet up. We have been at it since {SITE.founded}, and this is our logbook.
           </p>
           <p className="mt-7 animate-rise" style={{ animationDelay: "200ms" }}>
             <Link
