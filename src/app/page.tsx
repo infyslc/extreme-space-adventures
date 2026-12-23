@@ -82,7 +82,8 @@ export default function HomePage() {
           <p className="mt-7 animate-rise" style={{ animationDelay: "200ms" }}>
             <Link
               href={UTAH_FIRST.href}
-              className="inline-flex items-center gap-2.5 rounded-full border border-sun/50 bg-void/60 px-4 py-2 font-display text-sm font-semibold text-sun backdrop-blur-md transition-colors hover:border-sun hover:bg-sun/10 sm:text-base"
+              aria-label={UTAH_FIRST.label}
+              className="inline-flex items-center gap-2.5 whitespace-nowrap rounded-full border border-sun/50 bg-void/60 px-4 py-2 font-display text-sm font-semibold text-sun backdrop-blur-md transition-colors hover:border-sun hover:bg-sun/10 sm:text-base"
             >
               <span aria-hidden="true" className="h-2 w-2 shrink-0 rounded-full bg-sun shadow-[0_0_12px_3px_rgb(255_179_107/0.6)]" />
               {UTAH_FIRST.short}

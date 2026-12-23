@@ -26,7 +26,8 @@ export const SITE = {
 
 export const UTAH_FIRST = {
   claim: "The first group in Utah to launch this kind of amateur high-altitude balloon flight.",
-  short: "The first group in Utah to launch this kind of balloon flight",
+  short: "Utah's first to fly this high",
+  label: "Utah's first to fly this high: the first group in Utah to launch this kind of balloon flight. Read how on the science page.",
   href: "/science#utah-first",
 } as const;
 
